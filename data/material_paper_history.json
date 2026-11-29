@@ -431,7 +431,7 @@
     "year": 2019,
     "doi": "https://doi.org/10.1038/s41578-019-0121-4",
     "pdf_url": "",
-    "citation_count": 5519,
+    "citation_count": 5522,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Reviews Materials",
@@ -759,7 +759,7 @@
     "year": 2014,
     "doi": "https://doi.org/10.1038/nphoton.2014.134",
     "pdf_url": "",
-    "citation_count": 8291,
+    "citation_count": 8296,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Photonics",
@@ -1119,7 +1119,7 @@
     "year": 2013,
     "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
     "pdf_url": "",
-    "citation_count": 1433,
+    "citation_count": 1437,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
@@ -1831,7 +1831,7 @@
     "year": 1994,
     "doi": "https://doi.org/10.1007/978-1-4615-2704-6",
     "pdf_url": "",
-    "citation_count": 301,
+    "citation_count": 302,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Kluwer international series in engineering and computer science",
@@ -2142,7 +2142,7 @@
     "year": 2019,
     "doi": "https://doi.org/10.1002/eem2.12056",
     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eem2.12056",
-    "citation_count": 504,
+    "citation_count": 505,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Energy & environment materials",

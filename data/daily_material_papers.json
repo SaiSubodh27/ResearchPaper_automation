@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:29:34.650415Z",
+  "updated_at": "2026-11-30T04:59:52.953114Z",
   "count": 24,
   "papers": [
     {
@@ -103,33 +103,6 @@
       "subfield": "material science discovery"
     },
     {
-      "id": "43051294",
-      "title": "Band-Edge-Extended Heterointerfaces for Perovskite Solar Cells and Tandems",
-      "abstract": "",
-      "authors": [
-        "Dong B",
-        "Cui M",
-        "Chen C",
-        "Zhao R",
-        "Ju H"
-      ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1038/s41586-026-11427-1",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Europe PMC",
-      "journal": {
-        "journal_name": "Nature",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q1",
-        "quality_tier": "Top-Tier (Q1)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "perovskite solar cells"
-    },
-    {
       "id": "https://openalex.org/W1999717631",
       "title": "The emergence of perovskite solar cells",
       "abstract": "",
@@ -141,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8296,
+      "citation_count": 8309,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -167,7 +140,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1016/j.solmat.2015.12.025",
       "pdf_url": "http://handle.unsw.edu.au/1959.4/unsworks_38687",
-      "citation_count": 1120,
+      "citation_count": 1121,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Solar Energy Materials and Solar Cells",
@@ -198,6 +171,33 @@
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Advanced Science",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "perovskite solar cells"
+    },
+    {
+      "id": "https://openalex.org/W4406426717",
+      "title": "Perovskite solar cells",
+      "abstract": "",
+      "authors": [
+        "Jiye Han",
+        "Keonwoo Park",
+        "Shaun Tan",
+        "Yana Vaynzof",
+        "Jingjing Xue"
+      ],
+      "year": 2025,
+      "doi": "https://doi.org/10.1038/s43586-024-00373-9",
+      "pdf_url": "",
+      "citation_count": 436,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Nature Reviews Methods Primers",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -243,7 +243,7 @@
       ],
       "year": 2022,
       "doi": "https://doi.org/10.1103/prxenergy.1.031002",
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PRXEnergy.1.031002",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PRXEnergy.1.031002",
       "citation_count": 68,
       "source_api": "OpenAlex",
       "journal": {
@@ -429,7 +429,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5522,
+      "citation_count": 5527,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -456,7 +456,7 @@
       "year": 2017,
       "doi": "https://doi.org/10.1038/s41529-017-0009-y",
       "pdf_url": "https://www.nature.com/articles/s41529-017-0009-y.pdf",
-      "citation_count": 662,
+      "citation_count": 664,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "npj Materials Degradation",
@@ -527,7 +527,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1437,
+      "citation_count": 1442,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",

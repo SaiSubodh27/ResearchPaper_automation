@@ -431,7 +431,7 @@
     "year": 2019,
     "doi": "https://doi.org/10.1038/s41578-019-0121-4",
     "pdf_url": "",
-    "citation_count": 5527,
+    "citation_count": 5538,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Reviews Materials",
@@ -1119,7 +1119,7 @@
     "year": 2013,
     "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
     "pdf_url": "",
-    "citation_count": 1442,
+    "citation_count": 1444,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
@@ -1831,7 +1831,7 @@
     "year": 1994,
     "doi": "https://doi.org/10.1007/978-1-4615-2704-6",
     "pdf_url": "",
-    "citation_count": 302,
+    "citation_count": 303,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Kluwer international series in engineering and computer science",
@@ -1899,7 +1899,7 @@
   {
     "id": "https://openalex.org/W1554316266",
     "title": "Towards a Content-Based Material Science Discovery Network",
-    "abstract": "Many publicly available databases exist for managing materials scientific data. These databases contain in- formation from a wide variety of work, and the infor- mation is typically encoded in some proprietary format aimed at highlighting the goals of their particular back- grounds and purposes. In order to accelerate the rate at which new materials are discovered, these databases must be federated to provide materials scientists with the means to efficiently access large quantities of highly relevant data. This position paper advocates the design of a content-based material science discovery network that can allow for more intelligent reasoning over the databases than current implementations can afford. We will discuss the gains of using a hierarchical ontology for describing metadata that captures the various layers of the materials science domain. We will then discuss our approach in a content-based networking context.",
+    "abstract": "Many publicly available databases exist for managing materials scientific data. These databases contain information from a wide variety of work, and the information is typically encoded in some proprietary format aimed at highlighting the goals of their particular backgrounds and purposes. In order to accelerate the rate at which new materials are discovered, these databases must be federated to provide materials scientists with the means to efficiently access large quantities of highly relevant data. This position paper advocates the design of a content-based material science discovery network that can allow for more intelligent reasoning over the databases than current implementations can afford. We will discuss the gains of using a hierarchical ontology for describing metadata that captures the various layers of the materials science domain. We will then discuss our approach in a content-based networking context.",
     "authors": [
       "Emily LeBlanc",
       "Marcello Balduccini",
@@ -2091,7 +2091,7 @@
     "year": 2017,
     "doi": "https://doi.org/10.1038/s41529-017-0009-y",
     "pdf_url": "https://www.nature.com/articles/s41529-017-0009-y.pdf",
-    "citation_count": 664,
+    "citation_count": 665,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "npj Materials Degradation",
@@ -2142,7 +2142,7 @@
     "year": 2019,
     "doi": "https://doi.org/10.1002/eem2.12056",
     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eem2.12056",
-    "citation_count": 505,
+    "citation_count": 506,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Energy & environment materials",
@@ -2628,7 +2628,7 @@
     "year": 2013,
     "doi": "https://doi.org/10.1002/wcms.1125",
     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1125",
-    "citation_count": 285,
+    "citation_count": 286,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",
@@ -2845,5 +2845,124 @@
       "publisher": "Academic Publisher"
     },
     "subfield": "high entropy alloys"
+  },
+  {
+    "id": "10.1201/9781003478027-6",
+    "title": "PIN and NIP Perovskite Solar Cells",
+    "abstract": "",
+    "authors": [
+      "B. Mounika",
+      "J. Ajayan"
+    ],
+    "year": 2025,
+    "doi": "https://doi.org/10.1201/9781003478027-6",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Crossref",
+    "journal": {
+      "journal_name": "Perovskite Solar Cells",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "CRC Press"
+    },
+    "subfield": "perovskite solar cells"
+  },
+  {
+    "id": "http://arxiv.org/abs/1606.00335v2",
+    "title": "Dynamic electrical behavior of halide perovskite based solar cells",
+    "abstract": "A dynamic electrical model is introduced to investigate the hysteretic effects in the I-V characteristics of perovskite based solar cells. By making a simple ansatz for the polarization relaxation, our model is able to reproduce qualitatively and quantitatively detailed features of measured I-V characteristics. Pre-poling effects are discussed, pointing out the differences between initially over- and under-polarized samples. In particular, the presence of the current over-shoot observed in the reverse characteristics is correlated with the solar cell pre-conditioning. Furthermore, the dynamic hysteresis is analyzed with respect to changing the bias scan rate, the obtained results being consistent with experimentally reported data: the hysteresis amplitude is maximum at intermediate scan rates, while at very slow and very fast ones it becomes negligible. The effects induced by different relaxation time scales are assessed. The proposed dynamic electrical model offers a comprehensive view of the solar cell operation, being a practical tool for future calibration of tentative microscopic descriptions.",
+    "authors": [
+      "George Alexandru Nemnes",
+      "Cristina Besleaga",
+      "Andrei Gabriel Tomulescu",
+      "Ioana Pintilie",
+      "Lucian Pintilie"
+    ],
+    "year": 2016,
+    "doi": "https://doi.org/10.48550/arXiv.1606.00335v2",
+    "pdf_url": "https://arxiv.org/pdf/1606.00335v2",
+    "citation_count": 0,
+    "source_api": "arXiv",
+    "journal": {
+      "journal_name": "arXiv Preprint",
+      "is_peer_reviewed": false,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Preprint (Unranked)",
+      "quality_tier": "Preprint",
+      "publisher": "arXiv / Open Repository"
+    },
+    "subfield": "perovskite solar cells"
+  },
+  {
+    "id": "10.1063/12.0005242",
+    "title": "Sponsors: International Congress on Graphene, 2D Materials and Applications 2D Materials 2019",
+    "abstract": "",
+    "authors": [],
+    "year": 2021,
+    "doi": "https://doi.org/10.1063/12.0005242",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Crossref",
+    "journal": {
+      "journal_name": "AIP Conference Proceedings",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "AIP Publishing"
+    },
+    "subfield": "graphene 2D materials"
+  },
+  {
+    "id": "10.1063/12.0004940",
+    "title": "Preface: International Congress on Graphene, 2D Materials and Applications 2D Materials 2019",
+    "abstract": "",
+    "authors": [],
+    "year": 2021,
+    "doi": "https://doi.org/10.1063/12.0004940",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Crossref",
+    "journal": {
+      "journal_name": "AIP Conference Proceedings",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "AIP Publishing"
+    },
+    "subfield": "graphene 2D materials"
+  },
+  {
+    "id": "http://arxiv.org/abs/2308.15820v1",
+    "title": "Fermi level depinning via insertion of a graphene buffer layer at the gold-2D tin monoxide contact",
+    "abstract": "Two-dimensional (2D) tin monoxide (SnO) has attracted much attention owing to its distinctive electronic and optical properties, which render itself suitable as a channel material in field effect transistors (FETs). However, upon contact with metals for such applications, the Fermi level pinning effect may occur, where states are induced in its band gap by the metal, hindering its intrinsic semiconducting properties. We propose the insertion of graphene at the contact interface to alleviate the metal-induced gap states. By using gold (Au) as the electrode material and monolayer SnO (mSnO) as the channel material, the geometry, bonding strength, charge transfer and tunnel barriers of charges, and electronic properties including the work function, band structure, density of states, and Schottky barriers are thoroughly investigated using first-principles calculations for the structures with and without graphene to reveal the contact behaviours and Fermi level depinning mechanism. It has been demonstrated that strong covalent bonding is formed between gold and mSnO, while the graphene interlayer forms weak van der Waals interaction with both materials, which minimises the perturbance to the band structure of mSnO. The effects of out-of-plane compression are also analysed to assess the performance of the contact under mechanical deformation, and a feasible fabrication route for the heterostructure with graphene is proposed. This work systematically explores the properties of the Au-mSnO contact for applications in FETs and provides thorough guidance for future exploitation of 2D materials in various electronic applications and for selection of buffer layers to improve metal-semiconductor contact.",
+    "authors": [
+      "Yujia Tian",
+      "Devesh R. Kripalani",
+      "Ming Xue",
+      "Kun Zhou"
+    ],
+    "year": 2023,
+    "doi": "https://doi.org/10.48550/arXiv.2308.15820v1",
+    "pdf_url": "https://arxiv.org/pdf/2308.15820v1",
+    "citation_count": 0,
+    "source_api": "arXiv",
+    "journal": {
+      "journal_name": "arXiv Preprint",
+      "is_peer_reviewed": false,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Preprint (Unranked)",
+      "quality_tier": "Preprint",
+      "publisher": "arXiv / Open Repository"
+    },
+    "subfield": "graphene 2D materials"
   }
 ]

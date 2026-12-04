@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:45:59.277629Z",
+  "updated_at": "2026-12-04T11:59:22.429858Z",
   "count": 24,
   "papers": [
     {
@@ -114,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8328,
+      "citation_count": 8332,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -232,22 +232,23 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "https://openalex.org/W4312121287",
-      "title": "Importance of Thermal Transport for the Design of Solid-State Battery Materials",
-      "abstract": "Increasing demand for safe and reliable energy storage drives research in all-solid-state batteries, and better battery design motivates researchers to understand the thermal properties of battery materials.",
+      "id": "https://openalex.org/W3171577284",
+      "title": "Accelerated Atomistic Modeling of Solid-State Battery Materials With Machine Learning",
+      "abstract": "Materials for solid-state batteries often exhibit complex chemical compositions, defects, and disorder, making both experimental characterization and direct modeling with first principles methods challenging. Machine learning (ML) has proven versatile for accelerating or circumventing first-principles calculations, thereby facilitating the modeling of materials properties that are otherwise hard to access. ML potentials trained on accurate first principles data enable computationally efficient linear-scaling atomistic simulations with an accuracy close to the reference method. ML-based property-prediction and inverse design techniques are powerful for the computational search for new materials. Here, we give an overview of recent methodological advancements of ML techniques for atomic-scale modeling and materials design. We review applications to materials for solid-state batteries, including electrodes, solid electrolytes, coatings, and the complex interfaces involved.",
       "authors": [
-        "Matthias T. Agne",
-        "Thorben Böger",
-        "Tim Bernges",
-        "Wolfgang G. Zeier"
+        "Haoyue Guo",
+        "Qian Wang",
+        "Annika Stuke",
+        "Alexander Urban",
+        "Nongnuch Artrith"
       ],
-      "year": 2022,
-      "doi": "https://doi.org/10.1103/prxenergy.1.031002",
-      "pdf_url": "https://link.aps.org/pdf/10.1103/PRXEnergy.1.031002",
-      "citation_count": 68,
+      "year": 2021,
+      "doi": "https://doi.org/10.3389/fenrg.2021.695902",
+      "pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.695902/pdf",
+      "citation_count": 78,
       "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "PRX Energy",
+        "journal_name": "Frontiers in Energy Research",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -283,29 +284,25 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "41189429",
-      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
+      "id": "10.2172/2326225",
+      "title": "Sulfide Glass Solid-State Electrolyte Separators for Semi-Solid Li-S Batteries",
       "abstract": "",
       "authors": [
-        "Shen H",
-        "Jia Z",
-        "Zhang Y",
-        "Chen S",
-        "Huang Z"
+        "Tom Yersak"
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1002/adma.202515467",
+      "year": 2023,
+      "doi": "https://doi.org/10.2172/2326225",
       "pdf_url": "",
-      "citation_count": 3,
-      "source_api": "Europe PMC",
+      "citation_count": 0,
+      "source_api": "Crossref",
       "journal": {
-        "journal_name": "Adv Mater",
+        "journal_name": "TechBlick - Battery Materials and Solid-State Batteries",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
+        "publisher": "US DOE"
       },
       "subfield": "solid state battery materials"
     },
@@ -425,7 +422,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5556,
+      "citation_count": 5559,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -523,7 +520,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1446,
+      "citation_count": 1447,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",

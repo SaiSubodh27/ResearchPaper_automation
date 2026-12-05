@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:59:22.429858Z",
+  "updated_at": "2026-12-05T05:05:53.991432Z",
   "count": 24,
   "papers": [
     {
@@ -284,52 +284,83 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "10.2172/2326225",
-      "title": "Sulfide Glass Solid-State Electrolyte Separators for Semi-Solid Li-S Batteries",
+      "id": "41189429",
+      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
       "abstract": "",
       "authors": [
-        "Tom Yersak"
+        "Shen H",
+        "Jia Z",
+        "Zhang Y",
+        "Chen S",
+        "Huang Z"
       ],
-      "year": 2023,
-      "doi": "https://doi.org/10.2172/2326225",
+      "year": 2026,
+      "doi": "https://doi.org/10.1002/adma.202515467",
       "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
+      "citation_count": 3,
+      "source_api": "Europe PMC",
       "journal": {
-        "journal_name": "TechBlick - Battery Materials and Solid-State Batteries",
+        "journal_name": "Adv Mater",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "US DOE"
+        "publisher": "Academic Publisher"
       },
       "subfield": "solid state battery materials"
     },
     {
-      "id": "10.1007/s42114-026-01642-9",
-      "title": "Tailoring triply periodic minimal surface architectures with Ti₃C₂Tₓ MXene for high-performance absorptive EMI shielding",
+      "id": "37955406",
+      "title": "Post-Graphene 2D Materials: Structures, Properties, and Cancer Therapy Applications",
       "abstract": "",
       "authors": [
-        "Abdallah Kamal",
-        "Baosong Li",
-        "Suhail K. Siddique",
-        "Dawei Zhang",
-        "Kishor B. Shingare"
+        "Kuang F",
+        "Hui T",
+        "Chen Y",
+        "Qiu M",
+        "Gao X."
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1007/s42114-026-01642-9",
+      "year": 2024,
+      "doi": "https://doi.org/10.1002/adhm.202302604",
       "pdf_url": "",
-      "citation_count": 7,
-      "source_api": "Crossref",
+      "citation_count": 5,
+      "source_api": "Europe PMC",
       "journal": {
-        "journal_name": "Advanced Composites and Hybrid Materials",
+        "journal_name": "Adv Healthc Mater",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Springer Science and Business Media LLC"
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
+      "id": "32435844",
+      "title": "Using Post-graphene 2D Materials to Detect and Remove Pesticides: Recent Advances and Future Recommendations",
+      "abstract": "",
+      "authors": [
+        "Yang Q",
+        "Lu L",
+        "Xu Q",
+        "Tang S",
+        "Yu Y."
+      ],
+      "year": 2021,
+      "doi": "https://doi.org/10.1007/s00128-020-02868-z",
+      "pdf_url": "",
+      "citation_count": 4,
+      "source_api": "Europe PMC",
+      "journal": {
+        "journal_name": "Bull Environ Contam Toxicol",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
       },
       "subfield": "graphene 2D materials"
     },
@@ -374,33 +405,6 @@
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Johnson Matthey Technology Review",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
-      "id": "https://openalex.org/W4396606210",
-      "title": "Bismuth tri-iodide – Graphene 2D material",
-      "abstract": "",
-      "authors": [
-        "L. Fornaro",
-        "Camila Maidana",
-        "Heinkel Bentos Pereira",
-        "Ana Lía Noguera",
-        "Álvaro Olivera"
-      ],
-      "year": 2024,
-      "doi": "https://doi.org/10.1016/j.jcrysgro.2024.127738",
-      "pdf_url": "",
-      "citation_count": 1,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "Journal of Crystal Growth",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,

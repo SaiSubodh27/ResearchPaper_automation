@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:05:53.991432Z",
+  "updated_at": "2026-12-06T04:45:58.524789Z",
   "count": 24,
   "papers": [
     {
@@ -103,6 +103,33 @@
       "subfield": "material science discovery"
     },
     {
+      "id": "43051294",
+      "title": "Band-Edge-Extended Heterointerfaces for Perovskite Solar Cells and Tandems",
+      "abstract": "",
+      "authors": [
+        "Dong B",
+        "Cui M",
+        "Chen C",
+        "Zhao R",
+        "Ju H"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1038/s41586-026-11427-1",
+      "pdf_url": "",
+      "citation_count": 0,
+      "source_api": "Europe PMC",
+      "journal": {
+        "journal_name": "Nature",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q1",
+        "quality_tier": "Top-Tier (Q1)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "perovskite solar cells"
+    },
+    {
       "id": "https://openalex.org/W1999717631",
       "title": "The emergence of perovskite solar cells",
       "abstract": "",
@@ -114,7 +141,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8332,
+      "citation_count": 8342,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -167,37 +194,10 @@
       "year": 2016,
       "doi": "https://doi.org/10.1002/advs.201500324",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.201500324",
-      "citation_count": 710,
+      "citation_count": 711,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Advanced Science",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "perovskite solar cells"
-    },
-    {
-      "id": "https://openalex.org/W4406426717",
-      "title": "Perovskite solar cells",
-      "abstract": "",
-      "authors": [
-        "Jiye Han",
-        "Keonwoo Park",
-        "Shaun Tan",
-        "Yana Vaynzof",
-        "Jingjing Xue"
-      ],
-      "year": 2025,
-      "doi": "https://doi.org/10.1038/s43586-024-00373-9",
-      "pdf_url": "",
-      "citation_count": 440,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "Nature Reviews Methods Primers",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -245,10 +245,36 @@
       "year": 2021,
       "doi": "https://doi.org/10.3389/fenrg.2021.695902",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.695902/pdf",
-      "citation_count": 78,
+      "citation_count": 79,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Frontiers in Energy Research",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "solid state battery materials"
+    },
+    {
+      "id": "https://openalex.org/W4312121287",
+      "title": "Importance of Thermal Transport for the Design of Solid-State Battery Materials",
+      "abstract": "Increasing demand for safe and reliable energy storage drives research in all-solid-state batteries, and better battery design motivates researchers to understand the thermal properties of battery materials.",
+      "authors": [
+        "Matthias T. Agne",
+        "Thorben Böger",
+        "Tim Bernges",
+        "Wolfgang G. Zeier"
+      ],
+      "year": 2022,
+      "doi": "https://doi.org/10.1103/prxenergy.1.031002",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PRXEnergy.1.031002",
+      "citation_count": 68,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "PRX Energy",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -284,31 +310,31 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "41189429",
-      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
+      "id": "10.1007/s42114-026-01642-9",
+      "title": "Tailoring triply periodic minimal surface architectures with Ti₃C₂Tₓ MXene for high-performance absorptive EMI shielding",
       "abstract": "",
       "authors": [
-        "Shen H",
-        "Jia Z",
-        "Zhang Y",
-        "Chen S",
-        "Huang Z"
+        "Abdallah Kamal",
+        "Baosong Li",
+        "Suhail K. Siddique",
+        "Dawei Zhang",
+        "Kishor B. Shingare"
       ],
       "year": 2026,
-      "doi": "https://doi.org/10.1002/adma.202515467",
+      "doi": "https://doi.org/10.1007/s42114-026-01642-9",
       "pdf_url": "",
-      "citation_count": 3,
-      "source_api": "Europe PMC",
+      "citation_count": 7,
+      "source_api": "Crossref",
       "journal": {
-        "journal_name": "Adv Mater",
+        "journal_name": "Advanced Composites and Hybrid Materials",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
+        "publisher": "Springer Science and Business Media LLC"
       },
-      "subfield": "solid state battery materials"
+      "subfield": "graphene 2D materials"
     },
     {
       "id": "37955406",
@@ -392,29 +418,6 @@
       "subfield": "graphene 2D materials"
     },
     {
-      "id": "https://openalex.org/W2922957936",
-      "title": "Graphene & 2D Materials: From Research to Applications",
-      "abstract": "",
-      "authors": [
-        "Richard A. P. Smith"
-      ],
-      "year": 2019,
-      "doi": "https://doi.org/10.1595/205651319x15472161674581",
-      "pdf_url": "https://doi.org/10.1595/205651319x15472161674581",
-      "citation_count": 2,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "Johnson Matthey Technology Review",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
       "id": "https://openalex.org/W2951539866",
       "title": "High-entropy alloys",
       "abstract": "",
@@ -426,7 +429,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5559,
+      "citation_count": 5568,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -524,10 +527,35 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1447,
+      "citation_count": 1448,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q2",
+        "quality_tier": "High Quality (Q2)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "density functional theory materials"
+    },
+    {
+      "id": "https://openalex.org/W2624679515",
+      "title": "Computational predictions of energy materials using density functional theory",
+      "abstract": "",
+      "authors": [
+        "Anubhav Jain",
+        "Yongwoo Shin",
+        "Kristin Aslaug Persson"
+      ],
+      "year": 2016,
+      "doi": "https://doi.org/10.1038/natrevmats.2015.4",
+      "pdf_url": "",
+      "citation_count": 1005,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Nature Reviews Materials",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -550,34 +578,10 @@
       "year": 2019,
       "doi": "https://doi.org/10.1002/eem2.12056",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eem2.12056",
-      "citation_count": 510,
+      "citation_count": 511,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Energy & environment materials",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "density functional theory materials"
-    },
-    {
-      "id": "https://openalex.org/W2061098915",
-      "title": "Density functional theory in materials science",
-      "abstract": "Materials science is a highly interdisciplinary field. It is devoted to the understanding of the relationship between (a) fundamental physical and chemical properties governing processes at the atomistic scale with (b) typically macroscopic properties required of materials in engineering applications. For many materials, this relationship is not only determined by chemical composition, but strongly governed by microstructure. The latter is a consequence of carefully selected process conditions (e.g., mechanical forming and annealing in metallurgy or epitaxial growth in semiconductor technology). A key task of computational materials science is to unravel the often hidden composition-structure-property relationships using computational techniques. The present paper does not aim to give a complete review of all aspects of materials science. Rather, we will present the key concepts underlying the computation of selected material properties and discuss the major classes of materials to which they are applied. Specifically, our focus will be on methods used to describe single or polycrystalline bulk materials of semiconductor, metal or ceramic form.",
-      "authors": [
-        "Jörg Neugebauer",
-        "Tilmann Hickel"
-      ],
-      "year": 2013,
-      "doi": "https://doi.org/10.1002/wcms.1125",
-      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1125",
-      "citation_count": 287,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,

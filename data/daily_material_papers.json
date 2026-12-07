@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:45:58.524789Z",
+  "updated_at": "2026-12-07T05:04:50.858458Z",
   "count": 24,
   "papers": [
     {
@@ -141,7 +141,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8342,
+      "citation_count": 8348,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -167,7 +167,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1016/j.solmat.2015.12.025",
       "pdf_url": "http://handle.unsw.edu.au/1959.4/unsworks_38687",
-      "citation_count": 1124,
+      "citation_count": 1126,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Solar Energy Materials and Solar Cells",
@@ -194,7 +194,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1002/advs.201500324",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.201500324",
-      "citation_count": 711,
+      "citation_count": 713,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Advanced Science",
@@ -259,32 +259,6 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "https://openalex.org/W4312121287",
-      "title": "Importance of Thermal Transport for the Design of Solid-State Battery Materials",
-      "abstract": "Increasing demand for safe and reliable energy storage drives research in all-solid-state batteries, and better battery design motivates researchers to understand the thermal properties of battery materials.",
-      "authors": [
-        "Matthias T. Agne",
-        "Thorben Böger",
-        "Tim Bernges",
-        "Wolfgang G. Zeier"
-      ],
-      "year": 2022,
-      "doi": "https://doi.org/10.1103/prxenergy.1.031002",
-      "pdf_url": "https://link.aps.org/pdf/10.1103/PRXEnergy.1.031002",
-      "citation_count": 68,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "PRX Energy",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "solid state battery materials"
-    },
-    {
       "id": "https://openalex.org/W4280633955",
       "title": "Review on the lithium transport mechanism in solid‐state battery materials",
       "abstract": "The growing demands to mitigate climate change and environmental degradation stimulate the rapid developments of rechargeable lithium (Li) battery technologies. Fast Li transports in battery materials are of essential significance to ensure superior Li dynamical stability and rate performance of batteries. Herein, the Li transport mechanisms in solid‐state battery materials (SSBMs) are comprehensively summarized. The collective diffusion mechanisms in solid electrolytes are elaborated, which are further understood from multiple perspectives including lattice dynamics, crystalline structure, and electronic structure. With the exponentially improving performance of computers, atomistic simulations have been playing an increasingly important role in revealing and understanding the Li transport in SSBMs, bridging the gap between experimental phenomena and theoretical models. Theoretical and experimental characterization methods for Li transports are discussed. The design strategies toward fast Li transports are classified. Finally, a perspective on the achievements and challenges of probing Li transports is provided. This article is categorized under: Structure and Mechanism > Computational Materials Science",
@@ -300,6 +274,33 @@
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "solid state battery materials"
+    },
+    {
+      "id": "41189429",
+      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
+      "abstract": "",
+      "authors": [
+        "Shen H",
+        "Jia Z",
+        "Zhang Y",
+        "Chen S",
+        "Huang Z"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1002/adma.202515467",
+      "pdf_url": "",
+      "citation_count": 3,
+      "source_api": "Europe PMC",
+      "journal": {
+        "journal_name": "Adv Mater",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -337,50 +338,19 @@
       "subfield": "graphene 2D materials"
     },
     {
-      "id": "37955406",
-      "title": "Post-Graphene 2D Materials: Structures, Properties, and Cancer Therapy Applications",
-      "abstract": "",
+      "id": "https://openalex.org/W2922957936",
+      "title": "Graphene & 2D Materials: From Research to Applications",
+      "abstract": "Characterisation and understanding of 2D materials is",
       "authors": [
-        "Kuang F",
-        "Hui T",
-        "Chen Y",
-        "Qiu M",
-        "Gao X."
+        "Richard A. P. Smith"
       ],
-      "year": 2024,
-      "doi": "https://doi.org/10.1002/adhm.202302604",
-      "pdf_url": "",
-      "citation_count": 5,
-      "source_api": "Europe PMC",
+      "year": 2019,
+      "doi": "https://doi.org/10.1595/205651319x15472161674581",
+      "pdf_url": "https://technology.matthey.com/content/journals/10.1595/205651319X15472161674581?crawler=true&mimetype=application/pdf",
+      "citation_count": 3,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "Adv Healthc Mater",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
-      "id": "32435844",
-      "title": "Using Post-graphene 2D Materials to Detect and Remove Pesticides: Recent Advances and Future Recommendations",
-      "abstract": "",
-      "authors": [
-        "Yang Q",
-        "Lu L",
-        "Xu Q",
-        "Tang S",
-        "Yu Y."
-      ],
-      "year": 2021,
-      "doi": "https://doi.org/10.1007/s00128-020-02868-z",
-      "pdf_url": "",
-      "citation_count": 4,
-      "source_api": "Europe PMC",
-      "journal": {
-        "journal_name": "Bull Environ Contam Toxicol",
+        "journal_name": "Johnson Matthey Technology Review",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -418,6 +388,33 @@
       "subfield": "graphene 2D materials"
     },
     {
+      "id": "https://openalex.org/W4396606210",
+      "title": "Bismuth tri-iodide – Graphene 2D material",
+      "abstract": "",
+      "authors": [
+        "L. Fornaro",
+        "Camila Maidana",
+        "Heinkel Bentos Pereira",
+        "Ana Lía Noguera",
+        "Álvaro Olivera"
+      ],
+      "year": 2024,
+      "doi": "https://doi.org/10.1016/j.jcrysgro.2024.127738",
+      "pdf_url": "",
+      "citation_count": 1,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Journal of Crystal Growth",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
       "id": "https://openalex.org/W2951539866",
       "title": "High-entropy alloys",
       "abstract": "",
@@ -429,7 +426,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5568,
+      "citation_count": 5572,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -456,7 +453,7 @@
       "year": 2017,
       "doi": "https://doi.org/10.1038/s41529-017-0009-y",
       "pdf_url": "https://www.nature.com/articles/s41529-017-0009-y.pdf",
-      "citation_count": 666,
+      "citation_count": 667,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "npj Materials Degradation",
@@ -527,35 +524,10 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1448,
+      "citation_count": 1449,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q2",
-        "quality_tier": "High Quality (Q2)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "density functional theory materials"
-    },
-    {
-      "id": "https://openalex.org/W2624679515",
-      "title": "Computational predictions of energy materials using density functional theory",
-      "abstract": "",
-      "authors": [
-        "Anubhav Jain",
-        "Yongwoo Shin",
-        "Kristin Aslaug Persson"
-      ],
-      "year": 2016,
-      "doi": "https://doi.org/10.1038/natrevmats.2015.4",
-      "pdf_url": "",
-      "citation_count": 1005,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "Nature Reviews Materials",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -578,10 +550,34 @@
       "year": 2019,
       "doi": "https://doi.org/10.1002/eem2.12056",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eem2.12056",
-      "citation_count": 511,
+      "citation_count": 512,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Energy & environment materials",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "density functional theory materials"
+    },
+    {
+      "id": "https://openalex.org/W2061098915",
+      "title": "Density functional theory in materials science",
+      "abstract": "Materials science is a highly interdisciplinary field. It is devoted to the understanding of the relationship between (a) fundamental physical and chemical properties governing processes at the atomistic scale with (b) typically macroscopic properties required of materials in engineering applications. For many materials, this relationship is not only determined by chemical composition, but strongly governed by microstructure. The latter is a consequence of carefully selected process conditions (e.g., mechanical forming and annealing in metallurgy or epitaxial growth in semiconductor technology). A key task of computational materials science is to unravel the often hidden composition-structure-property relationships using computational techniques. The present paper does not aim to give a complete review of all aspects of materials science. Rather, we will present the key concepts underlying the computation of selected material properties and discuss the major classes of materials to which they are applied. Specifically, our focus will be on methods used to describe single or polycrystalline bulk materials of semiconductor, metal or ceramic form.",
+      "authors": [
+        "Jörg Neugebauer",
+        "Tilmann Hickel"
+      ],
+      "year": 2013,
+      "doi": "https://doi.org/10.1002/wcms.1125",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1125",
+      "citation_count": 287,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,

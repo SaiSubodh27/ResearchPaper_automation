@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:04:50.858458Z",
+  "updated_at": "2026-12-08T08:58:44.295300Z",
   "count": 24,
   "papers": [
     {
@@ -103,33 +103,6 @@
       "subfield": "material science discovery"
     },
     {
-      "id": "43051294",
-      "title": "Band-Edge-Extended Heterointerfaces for Perovskite Solar Cells and Tandems",
-      "abstract": "",
-      "authors": [
-        "Dong B",
-        "Cui M",
-        "Chen C",
-        "Zhao R",
-        "Ju H"
-      ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1038/s41586-026-11427-1",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Europe PMC",
-      "journal": {
-        "journal_name": "Nature",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q1",
-        "quality_tier": "Top-Tier (Q1)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "perovskite solar cells"
-    },
-    {
       "id": "https://openalex.org/W1999717631",
       "title": "The emergence of perovskite solar cells",
       "abstract": "",
@@ -141,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8348,
+      "citation_count": 8353,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -167,7 +140,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1016/j.solmat.2015.12.025",
       "pdf_url": "http://handle.unsw.edu.au/1959.4/unsworks_38687",
-      "citation_count": 1126,
+      "citation_count": 1127,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Solar Energy Materials and Solar Cells",
@@ -198,6 +171,33 @@
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Advanced Science",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "perovskite solar cells"
+    },
+    {
+      "id": "https://openalex.org/W4406426717",
+      "title": "Perovskite solar cells",
+      "abstract": "",
+      "authors": [
+        "Jiye Han",
+        "Keonwoo Park",
+        "Shaun Tan",
+        "Yana Vaynzof",
+        "Jingjing Xue"
+      ],
+      "year": 2025,
+      "doi": "https://doi.org/10.1038/s43586-024-00373-9",
+      "pdf_url": "",
+      "citation_count": 443,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Nature Reviews Methods Primers",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -284,29 +284,25 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "41189429",
-      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
+      "id": "10.2172/2326225",
+      "title": "Sulfide Glass Solid-State Electrolyte Separators for Semi-Solid Li-S Batteries",
       "abstract": "",
       "authors": [
-        "Shen H",
-        "Jia Z",
-        "Zhang Y",
-        "Chen S",
-        "Huang Z"
+        "Tom Yersak"
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1002/adma.202515467",
+      "year": 2023,
+      "doi": "https://doi.org/10.2172/2326225",
       "pdf_url": "",
-      "citation_count": 3,
-      "source_api": "Europe PMC",
+      "citation_count": 0,
+      "source_api": "Crossref",
       "journal": {
-        "journal_name": "Adv Mater",
+        "journal_name": "TechBlick - Battery Materials and Solid-State Batteries",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
+        "publisher": "US DOE"
       },
       "subfield": "solid state battery materials"
     },
@@ -426,7 +422,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5572,
+      "citation_count": 5579,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -453,7 +449,7 @@
       "year": 2017,
       "doi": "https://doi.org/10.1038/s41529-017-0009-y",
       "pdf_url": "https://www.nature.com/articles/s41529-017-0009-y.pdf",
-      "citation_count": 667,
+      "citation_count": 668,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "npj Materials Degradation",
@@ -524,7 +520,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1449,
+      "citation_count": 1450,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
@@ -574,7 +570,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1002/wcms.1125",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1125",
-      "citation_count": 287,
+      "citation_count": 288,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:58:44.295300Z",
+  "updated_at": "2026-12-09T08:28:23.458922Z",
   "count": 24,
   "papers": [
     {
@@ -114,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8353,
+      "citation_count": 8351,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -140,7 +140,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1016/j.solmat.2015.12.025",
       "pdf_url": "http://handle.unsw.edu.au/1959.4/unsworks_38687",
-      "citation_count": 1127,
+      "citation_count": 1128,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Solar Energy Materials and Solar Cells",
@@ -194,7 +194,7 @@
       "year": 2025,
       "doi": "https://doi.org/10.1038/s43586-024-00373-9",
       "pdf_url": "",
-      "citation_count": 443,
+      "citation_count": 445,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Methods Primers",
@@ -307,33 +307,6 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "10.1007/s42114-026-01642-9",
-      "title": "Tailoring triply periodic minimal surface architectures with Ti₃C₂Tₓ MXene for high-performance absorptive EMI shielding",
-      "abstract": "",
-      "authors": [
-        "Abdallah Kamal",
-        "Baosong Li",
-        "Suhail K. Siddique",
-        "Dawei Zhang",
-        "Kishor B. Shingare"
-      ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1007/s42114-026-01642-9",
-      "pdf_url": "",
-      "citation_count": 7,
-      "source_api": "Crossref",
-      "journal": {
-        "journal_name": "Advanced Composites and Hybrid Materials",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Springer Science and Business Media LLC"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
       "id": "https://openalex.org/W2922957936",
       "title": "Graphene & 2D Materials: From Research to Applications",
       "abstract": "Characterisation and understanding of 2D materials is",
@@ -407,6 +380,32 @@
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
         "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
+      "id": "http://arxiv.org/abs/2308.15820v1",
+      "title": "Fermi level depinning via insertion of a graphene buffer layer at the gold-2D tin monoxide contact",
+      "abstract": "Two-dimensional (2D) tin monoxide (SnO) has attracted much attention owing to its distinctive electronic and optical properties, which render itself suitable as a channel material in field effect transistors (FETs). However, upon contact with metals for such applications, the Fermi level pinning effect may occur, where states are induced in its band gap by the metal, hindering its intrinsic semiconducting properties. We propose the insertion of graphene at the contact interface to alleviate the metal-induced gap states. By using gold (Au) as the electrode material and monolayer SnO (mSnO) as the channel material, the geometry, bonding strength, charge transfer and tunnel barriers of charges, and electronic properties including the work function, band structure, density of states, and Schottky barriers are thoroughly investigated using first-principles calculations for the structures with and without graphene to reveal the contact behaviours and Fermi level depinning mechanism. It has been demonstrated that strong covalent bonding is formed between gold and mSnO, while the graphene interlayer forms weak van der Waals interaction with both materials, which minimises the perturbance to the band structure of mSnO. The effects of out-of-plane compression are also analysed to assess the performance of the contact under mechanical deformation, and a feasible fabrication route for the heterostructure with graphene is proposed. This work systematically explores the properties of the Au-mSnO contact for applications in FETs and provides thorough guidance for future exploitation of 2D materials in various electronic applications and for selection of buffer layers to improve metal-semiconductor contact.",
+      "authors": [
+        "Yujia Tian",
+        "Devesh R. Kripalani",
+        "Ming Xue",
+        "Kun Zhou"
+      ],
+      "year": 2023,
+      "doi": "https://doi.org/10.48550/arXiv.2308.15820v1",
+      "pdf_url": "https://arxiv.org/pdf/2308.15820v1",
+      "citation_count": 0,
+      "source_api": "arXiv",
+      "journal": {
+        "journal_name": "arXiv Preprint",
+        "is_peer_reviewed": false,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Preprint (Unranked)",
+        "quality_tier": "Preprint",
+        "publisher": "arXiv / Open Repository"
       },
       "subfield": "graphene 2D materials"
     },
@@ -520,7 +519,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1450,
+      "citation_count": 1451,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
@@ -570,7 +569,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1002/wcms.1125",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1125",
-      "citation_count": 288,
+      "citation_count": 287,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T08:28:23.458922Z",
+  "updated_at": "2026-12-10T11:59:03.087746Z",
   "count": 24,
   "papers": [
     {
@@ -114,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8351,
+      "citation_count": 8371,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -140,7 +140,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1016/j.solmat.2015.12.025",
       "pdf_url": "http://handle.unsw.edu.au/1959.4/unsworks_38687",
-      "citation_count": 1128,
+      "citation_count": 1134,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Solar Energy Materials and Solar Cells",
@@ -167,7 +167,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1002/advs.201500324",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.201500324",
-      "citation_count": 713,
+      "citation_count": 714,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Advanced Science",
@@ -194,7 +194,7 @@
       "year": 2025,
       "doi": "https://doi.org/10.1038/s43586-024-00373-9",
       "pdf_url": "",
-      "citation_count": 445,
+      "citation_count": 446,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Methods Primers",
@@ -270,7 +270,7 @@
       "year": 2022,
       "doi": "https://doi.org/10.1002/wcms.1621",
       "pdf_url": "",
-      "citation_count": 62,
+      "citation_count": 63,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",
@@ -284,27 +284,112 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "10.2172/2326225",
-      "title": "Sulfide Glass Solid-State Electrolyte Separators for Semi-Solid Li-S Batteries",
+      "id": "41189429",
+      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
       "abstract": "",
       "authors": [
-        "Tom Yersak"
+        "Shen H",
+        "Jia Z",
+        "Zhang Y",
+        "Chen S",
+        "Huang Z"
       ],
-      "year": 2023,
-      "doi": "https://doi.org/10.2172/2326225",
+      "year": 2026,
+      "doi": "https://doi.org/10.1002/adma.202515467",
       "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
+      "citation_count": 3,
+      "source_api": "Europe PMC",
       "journal": {
-        "journal_name": "TechBlick - Battery Materials and Solid-State Batteries",
+        "journal_name": "Adv Mater",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "US DOE"
+        "publisher": "Academic Publisher"
       },
       "subfield": "solid state battery materials"
+    },
+    {
+      "id": "10.1007/s42114-026-01642-9",
+      "title": "Tailoring triply periodic minimal surface architectures with Ti₃C₂Tₓ MXene for high-performance absorptive EMI shielding",
+      "abstract": "",
+      "authors": [
+        "Abdallah Kamal",
+        "Baosong Li",
+        "Suhail K. Siddique",
+        "Dawei Zhang",
+        "Kishor B. Shingare"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1007/s42114-026-01642-9",
+      "pdf_url": "",
+      "citation_count": 7,
+      "source_api": "Crossref",
+      "journal": {
+        "journal_name": "Advanced Composites and Hybrid Materials",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
+      "id": "37955406",
+      "title": "Post-Graphene 2D Materials: Structures, Properties, and Cancer Therapy Applications",
+      "abstract": "",
+      "authors": [
+        "Kuang F",
+        "Hui T",
+        "Chen Y",
+        "Qiu M",
+        "Gao X."
+      ],
+      "year": 2024,
+      "doi": "https://doi.org/10.1002/adhm.202302604",
+      "pdf_url": "",
+      "citation_count": 5,
+      "source_api": "Europe PMC",
+      "journal": {
+        "journal_name": "Adv Healthc Mater",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
+      "id": "32435844",
+      "title": "Using Post-graphene 2D Materials to Detect and Remove Pesticides: Recent Advances and Future Recommendations",
+      "abstract": "",
+      "authors": [
+        "Yang Q",
+        "Lu L",
+        "Xu Q",
+        "Tang S",
+        "Yu Y."
+      ],
+      "year": 2021,
+      "doi": "https://doi.org/10.1007/s00128-020-02868-z",
+      "pdf_url": "",
+      "citation_count": 4,
+      "source_api": "Europe PMC",
+      "journal": {
+        "journal_name": "Bull Environ Contam Toxicol",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
     },
     {
       "id": "https://openalex.org/W2922957936",
@@ -330,86 +415,6 @@
       "subfield": "graphene 2D materials"
     },
     {
-      "id": "https://openalex.org/W7204468031",
-      "title": "Graphene as a Synthetic Platform for Post‐Graphene 2D Materials and Heterostructures",
-      "abstract": "Graphene's pioneering role as the first isolated and systematically studied 2D material has fueled intense research into its synthesis and applications, while simultaneously accelerating the discovery and development of numerous other 2D materials. Recent progress in synthesizing high-quality graphene, especially through the chemical vapor deposition (CVD) method, has been particularly significant, solidifying its position as a critical platform for propelling research across the entire field of 2D materials. This review summarizes the applications of high-quality graphene single crystals and films in synthesizing and engineering other 2D materials-including conventional inorganic and emerging organic 2D materials. We focus specifically on graphene's functions as a growth substrate and epitaxial template for optimizing the preparation of post-graphene 2D materials, and on its use in constructing heterostructures that broaden application prospects and enhance device performance. We further examine current challenges and future research directions, aiming to leverage high-quality graphene to achieve facile synthesis of post-graphene 2D materials and their heterostructures with precise control over composition, orientation, and interfacial interactions. Such advances are anticipated to enable high-performance devices in next-generation electronics, optoelectronics, sensors, catalysts, spintronics, and beyond.",
-      "authors": [
-        "Jing Wen",
-        "Boxi Yin",
-        "Jun Shen",
-        "Jing Li",
-        "Shan Liu"
-      ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1002/anie.9317311",
-      "pdf_url": "",
-      "citation_count": 2,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "Angewandte Chemie International Edition",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
-      "id": "https://openalex.org/W4396606210",
-      "title": "Bismuth tri-iodide – Graphene 2D material",
-      "abstract": "",
-      "authors": [
-        "L. Fornaro",
-        "Camila Maidana",
-        "Heinkel Bentos Pereira",
-        "Ana Lía Noguera",
-        "Álvaro Olivera"
-      ],
-      "year": 2024,
-      "doi": "https://doi.org/10.1016/j.jcrysgro.2024.127738",
-      "pdf_url": "",
-      "citation_count": 1,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "Journal of Crystal Growth",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
-      "id": "http://arxiv.org/abs/2308.15820v1",
-      "title": "Fermi level depinning via insertion of a graphene buffer layer at the gold-2D tin monoxide contact",
-      "abstract": "Two-dimensional (2D) tin monoxide (SnO) has attracted much attention owing to its distinctive electronic and optical properties, which render itself suitable as a channel material in field effect transistors (FETs). However, upon contact with metals for such applications, the Fermi level pinning effect may occur, where states are induced in its band gap by the metal, hindering its intrinsic semiconducting properties. We propose the insertion of graphene at the contact interface to alleviate the metal-induced gap states. By using gold (Au) as the electrode material and monolayer SnO (mSnO) as the channel material, the geometry, bonding strength, charge transfer and tunnel barriers of charges, and electronic properties including the work function, band structure, density of states, and Schottky barriers are thoroughly investigated using first-principles calculations for the structures with and without graphene to reveal the contact behaviours and Fermi level depinning mechanism. It has been demonstrated that strong covalent bonding is formed between gold and mSnO, while the graphene interlayer forms weak van der Waals interaction with both materials, which minimises the perturbance to the band structure of mSnO. The effects of out-of-plane compression are also analysed to assess the performance of the contact under mechanical deformation, and a feasible fabrication route for the heterostructure with graphene is proposed. This work systematically explores the properties of the Au-mSnO contact for applications in FETs and provides thorough guidance for future exploitation of 2D materials in various electronic applications and for selection of buffer layers to improve metal-semiconductor contact.",
-      "authors": [
-        "Yujia Tian",
-        "Devesh R. Kripalani",
-        "Ming Xue",
-        "Kun Zhou"
-      ],
-      "year": 2023,
-      "doi": "https://doi.org/10.48550/arXiv.2308.15820v1",
-      "pdf_url": "https://arxiv.org/pdf/2308.15820v1",
-      "citation_count": 0,
-      "source_api": "arXiv",
-      "journal": {
-        "journal_name": "arXiv Preprint",
-        "is_peer_reviewed": false,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Preprint (Unranked)",
-        "quality_tier": "Preprint",
-        "publisher": "arXiv / Open Repository"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
       "id": "https://openalex.org/W2951539866",
       "title": "High-entropy alloys",
       "abstract": "",
@@ -421,7 +426,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5579,
+      "citation_count": 5590,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -448,7 +453,7 @@
       "year": 2017,
       "doi": "https://doi.org/10.1038/s41529-017-0009-y",
       "pdf_url": "https://www.nature.com/articles/s41529-017-0009-y.pdf",
-      "citation_count": 668,
+      "citation_count": 672,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "npj Materials Degradation",
@@ -519,7 +524,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1451,
+      "citation_count": 1461,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
@@ -545,7 +550,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1002/eem2.12056",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eem2.12056",
-      "citation_count": 512,
+      "citation_count": 513,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Energy & environment materials",
@@ -569,7 +574,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1002/wcms.1125",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1125",
-      "citation_count": 287,
+      "citation_count": 288,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",

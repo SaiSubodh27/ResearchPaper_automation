@@ -420,27 +420,27 @@
     "subfield": "graphene 2D materials"
   },
   {
-    "id": "https://openalex.org/W2951539866",
-    "title": "High-entropy alloys",
+    "id": "10.1016/b978-0-12-800251-3.00002-x",
+    "title": "High-Entropy Alloys",
     "abstract": "",
     "authors": [
-      "E.P. George",
-      "Dierk Raabe",
-      "Robert O. Ritchie"
+      "B.S. Murty",
+      "J.W. Yeh",
+      "S. Ranganathan"
     ],
-    "year": 2019,
-    "doi": "https://doi.org/10.1038/s41578-019-0121-4",
+    "year": 2014,
+    "doi": "https://doi.org/10.1016/b978-0-12-800251-3.00002-x",
     "pdf_url": "",
-    "citation_count": 5568,
-    "source_api": "OpenAlex",
+    "citation_count": 316,
+    "source_api": "Crossref",
     "journal": {
-      "journal_name": "Nature Reviews Materials",
+      "journal_name": "High Entropy Alloys",
       "is_peer_reviewed": true,
       "citation_score": 0.0,
       "h_index": 0,
-      "quartile": "Q2",
-      "quality_tier": "High Quality (Q2)",
-      "publisher": "Academic Publisher"
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Elsevier"
     },
     "subfield": "high entropy alloys"
   },
@@ -2233,7 +2233,7 @@
     "subfield": "high entropy alloys"
   },
   {
-    "id": "PMC13667162",
+    "id": "42873008",
     "title": "Degradation and Stabilization of Inverted Perovskite Solar Cells",
     "abstract": "",
     "authors": [
@@ -2244,7 +2244,7 @@
       "Hou Z"
     ],
     "year": 2026,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/nano16191223",
     "pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13667162&blobtype=pdf",
     "citation_count": 0,
     "source_api": "Europe PMC",
@@ -2964,5 +2964,83 @@
       "publisher": "arXiv / Open Repository"
     },
     "subfield": "graphene 2D materials"
+  },
+  {
+    "id": "43050521",
+    "title": "Hierarchical interfacial anchoring for durable perovskite solar cells",
+    "abstract": "",
+    "authors": [
+      "Wu J",
+      "Wu H",
+      "Zhang Z",
+      "Guan X",
+      "Zhao J"
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1126/sciadv.aej6035",
+    "pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13781098&blobtype=pdf",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Sci Adv",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "perovskite solar cells"
+  },
+  {
+    "id": "43147680",
+    "title": "Hybrid Tin Oxide Bilayers for Efficient Perovskite Solar Cells",
+    "abstract": "",
+    "authors": [
+      "Benitez-Rodriguez JF",
+      "Yin J",
+      "Moon JS",
+      "Angmo D",
+      "Jasieniak JJ."
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acsami.6c11895",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "ACS Appl Mater Interfaces",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "perovskite solar cells"
+  },
+  {
+    "id": "PPR1389769",
+    "title": "Processing Science and Performance Evolution of All-Inorganic Perovskite Solar Cells",
+    "abstract": "",
+    "authors": [
+      "Shiva C",
+      "Karthikeyan M."
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.21203/rs.3.rs-11770588/v1",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Indexed Scientific Journal",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "perovskite solar cells"
   }
 ]

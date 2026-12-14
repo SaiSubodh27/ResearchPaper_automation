@@ -1,7 +1,84 @@
 {
-  "updated_at": "2026-12-13T10:44:37.569361Z",
+  "updated_at": "2026-12-14T11:28:36.668870Z",
   "count": 24,
   "papers": [
+    {
+      "id": "https://openalex.org/W2486570794",
+      "title": "Information Science for Materials Discovery and Design",
+      "abstract": "",
+      "authors": [
+        "Turab Lookman",
+        "Francis J. Alexander",
+        "Krishna Rajan"
+      ],
+      "year": 2015,
+      "doi": "https://doi.org/10.1007/978-3-319-23871-5",
+      "pdf_url": "",
+      "citation_count": 146,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Springer series in materials science",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q3",
+        "quality_tier": "Peer-Reviewed (Q3)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "material science discovery"
+    },
+    {
+      "id": "https://openalex.org/W4404850039",
+      "title": "Multimodal Machine Learning for Materials Science: Discovery of Novel Li-Ion Solid Electrolytes",
+      "abstract": "The widespread adoption of multimodal machine learning (ML) models such as GPT-4 and Gemini has revolutionized various research domains, including computer vision and natural language processing. However, their implementation in materials informatics remains underexplored, despite the availability of diverse modalities in materials data. This study introduces an approach to multimodal machine learning in materials science via composition-structure bimodal learning and proposes the COmposition-Structure Bimodal Network (COSNet). The COSNet demonstrates significantly improved performance in predicting a variety of material properties, such as lithium-ion conductivity in solid electrolytes, band gap, refractive index, and formation enthalpy. This research highlights the critical importance of representation alignment in multimodal learning for materials science, enabling knowledge transfer between modalities and avoiding biased or divergent learning. Furthermore, we present an integrated paradigm that combines multimodal learning, transfer learning, ensemble methods, and atomic simulation to facilitate the discovery of novel superionic conductors.",
+      "authors": [
+        "Shuo Wang",
+        "Sheng Gong",
+        "Thorben Böger",
+        "Jon A. Newnham",
+        "Daniele Vivona"
+      ],
+      "year": 2024,
+      "doi": "https://doi.org/10.1021/acs.chemmater.4c02257",
+      "pdf_url": "",
+      "citation_count": 30,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Chemistry of Materials",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "material science discovery"
+    },
+    {
+      "id": "https://openalex.org/W1554316266",
+      "title": "Towards a Content-Based Material Science Discovery Network",
+      "abstract": "Many publicly available databases exist for managing materials scientific data. These databases contain information from a wide variety of work, and the information is typically encoded in some proprietary format aimed at highlighting the goals of their particular backgrounds and purposes. In order to accelerate the rate at which new materials are discovered, these databases must be federated to provide materials scientists with the means to efficiently access large quantities of highly relevant data. This position paper advocates the design of a content-based material science discovery network that can allow for more intelligent reasoning over the databases than current implementations can afford. We will discuss the gains of using a hierarchical ontology for describing metadata that captures the various layers of the materials science domain. We will then discuss our approach in a content-based networking context.",
+      "authors": [
+        "Emily C. LeBlanc",
+        "Marcello Balduccini",
+        "William Clement Regli"
+      ],
+      "year": 2014,
+      "doi": "",
+      "pdf_url": "",
+      "citation_count": 1,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "National Conference on Artificial Intelligence",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "material science discovery"
+    },
     {
       "id": "10.33612/diss.688527261",
       "title": "Functionalized molecules via MCRs: applications in drug discovery and material science",
@@ -26,94 +103,74 @@
       "subfield": "material science discovery"
     },
     {
-      "id": "10.12681/eadd/54402",
-      "title": "Functionalized molecules via MCRs",
-      "abstract": "Στο πρώτο κεφάλαιο της διατριβής συντέθηκαν για πρώτη φορά 2-τετραζολο ινδόλια μέσω της αντίδρασης UT-4CR, τα οποία αποτελούν βιοϊσοστερή των 2-καρβοξυ ινδολίων. Πραγματοποιήθηκαν επιπλέον MCRs και διάφορες δευτερογενείς συνθετικές μετατροπές. Στο δεύτερο κεφάλαιο, εκμεταλλευόμενοι τα ευρήματα της παραπάνω μελέτης, συνθέσαμε επιτυχώς ινδολο αμίδια μέσω της αντίδρασης U-4CR. Η διαδικασία είναι πράσινη και βιώσιμη. Έπειτα (κεφάλαιο 3), πραγματοποιήθηκε η σύνθεση βιβλιοθηκών νέων παραγώγων διβενζοθειαζεπινών και βενζοθιαζινών. Αυτά αποτελούν προνομιούχες δομές και χρησιμοποιούνται ευρέως τόσο στην Φαρμακευτική Χημεία, όσο και στην Χημεία υλικών. Οι ενώσεις αξιολογήθηκαν με υπολογιστικές μελέτες.Στο δεύτερο μέρος της διατριβής (κεφάλαια 4 και 5) πραγματοποιήθηκαν συνθέσεις παραγώγων με έμφαση στις εφαρμογές τους ως ημιαγωγοί. Αναφέρθηκαν συνθέσεις ενώσεων βασιζόμενες στις φλουορενόνες/φλουορένια (κεφάλαιο 4) και TTF (κεφάλαιο 5). Στα τελευταία παράγωγα, πραγματοποιήθηκαν εκτενείς μετρήσεις τόσο σε διάλυμα όσο και σε φιλμ ώστε να αξιολογηθεί η αγωγιμότητά τους. Πάνω από 50 διαφορετικά παράγωγα συντέθηκαν και στα δύο project.",
-      "authors": [
-        "Ζαοφάνγκ Λέι"
-      ],
-      "year": null,
-      "doi": "https://doi.org/10.12681/eadd/54402",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
-      "journal": {
-        "journal_name": "Academic Journal",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "National Documentation Centre (EKT)"
-      },
-      "subfield": "material science discovery"
-    },
-    {
-      "id": "10.19080/jojms.2020.06.555680",
-      "title": "Quantum Computing will Revolutionize Chemical Analysis, Drug Discovery and New Material Design",
+      "id": "https://openalex.org/W1999717631",
+      "title": "The emergence of perovskite solar cells",
       "abstract": "",
       "authors": [
-        "Doug Finke"
+        "Martin Andrew Green",
+        "Anita W. Y. Ho-Baillie",
+        "Henry James Snaith"
       ],
-      "year": 2020,
-      "doi": "https://doi.org/10.19080/jojms.2020.06.555680",
+      "year": 2014,
+      "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
+      "citation_count": 8400,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "Juniper Online Journal Material Science",
+        "journal_name": "Nature Photonics",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Juniper Publishers"
+        "quartile": "Q2",
+        "quality_tier": "High Quality (Q2)",
+        "publisher": "Academic Publisher"
       },
-      "subfield": "material science discovery"
+      "subfield": "perovskite solar cells"
     },
     {
-      "id": "10.1039/d6dd90023b",
-      "title": "Introduction to “Quantum computing for chemistry, material science and biotechnology”",
-      "abstract": "\n                    Matthias Degroote, Joonho Lee and Pauline Ollitrault introduce the\n                    Digital Discovery\n                    themed collection on “Quantum computing for chemistry, material science and biotechnology”.\n                  ",
-      "authors": [
-        "Matthias Degroote",
-        "Joonho Lee",
-        "Pauline Ollitrault"
-      ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1039/d6dd90023b",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
-      "journal": {
-        "journal_name": "Digital Discovery",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Royal Society of Chemistry (RSC)"
-      },
-      "subfield": "material science discovery"
-    },
-    {
-      "id": "43050521",
-      "title": "Hierarchical interfacial anchoring for durable perovskite solar cells",
+      "id": "https://openalex.org/W2230864058",
+      "title": "Stability of perovskite solar cells",
       "abstract": "",
       "authors": [
-        "Wu J",
-        "Wu H",
-        "Zhang Z",
-        "Guan X",
-        "Zhao J"
+        "Dian Wang",
+        "Matthew Wright",
+        "Naveen Kumar Elumalai",
+        "Ashraf Uddin"
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1126/sciadv.aej6035",
-      "pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13781098&blobtype=pdf",
-      "citation_count": 0,
-      "source_api": "Europe PMC",
+      "year": 2016,
+      "doi": "https://doi.org/10.1016/j.solmat.2015.12.025",
+      "pdf_url": "http://handle.unsw.edu.au/1959.4/unsworks_38687",
+      "citation_count": 1138,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "Sci Adv",
+        "journal_name": "Solar Energy Materials and Solar Cells",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q2",
+        "quality_tier": "High Quality (Q2)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "perovskite solar cells"
+    },
+    {
+      "id": "https://openalex.org/W2275426597",
+      "title": "Advances in Perovskite Solar Cells",
+      "abstract": "Organolead halide perovskite materials possess a combination of remarkable optoelectronic properties, such as steep optical absorption edge and high absorption coefficients, long charge carrier diffusion lengths and lifetimes. Taken together with the ability for low temperature preparation, also from solution, perovskite-based devices, especially photovoltaic (PV) cells have been studied intensively, with remarkable progress in performance, over the past few years. The combination of high efficiency, low cost and additional (non-PV) applications provides great potential for commercialization. Performance and applications of perovskite solar cells often correlate with their device structures. Many innovative device structures were developed, aiming at large-scale fabrication, reducing fabrication cost, enhancing the power conversion efficiency and thus broadening potential future applications. This review summarizes typical structures of perovskite solar cells and comments on novel device structures. The applications of perovskite solar cells are discussed.",
+      "authors": [
+        "Chuantian Zuo",
+        "Henk J. Bolink",
+        "Hongwei Han",
+        "Jinsong Huang",
+        "David Cahen"
+      ],
+      "year": 2016,
+      "doi": "https://doi.org/10.1002/advs.201500324",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.201500324",
+      "citation_count": 714,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Advanced Science",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -124,23 +181,23 @@
       "subfield": "perovskite solar cells"
     },
     {
-      "id": "43147680",
-      "title": "Hybrid Tin Oxide Bilayers for Efficient Perovskite Solar Cells",
+      "id": "https://openalex.org/W4406426717",
+      "title": "Perovskite solar cells",
       "abstract": "",
       "authors": [
-        "Benitez-Rodriguez JF",
-        "Yin J",
-        "Moon JS",
-        "Angmo D",
-        "Jasieniak JJ."
+        "Jiye Han",
+        "Keonwoo Park",
+        "Shaun Tan",
+        "Yana Vaynzof",
+        "Jingjing Xue"
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1021/acsami.6c11895",
+      "year": 2025,
+      "doi": "https://doi.org/10.1038/s43586-024-00373-9",
       "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Europe PMC",
+      "citation_count": 448,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "ACS Appl Mater Interfaces",
+        "journal_name": "Nature Reviews Methods Primers",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
@@ -151,149 +208,105 @@
       "subfield": "perovskite solar cells"
     },
     {
-      "id": "42873008",
-      "title": "Degradation and Stabilization of Inverted Perovskite Solar Cells",
+      "id": "https://openalex.org/W396839203",
+      "title": "Solid State Batteries: Materials Design and Optimization",
       "abstract": "",
       "authors": [
-        "Qi R",
-        "Wang A",
-        "Gao G",
-        "Tian M",
-        "Hou Z"
+        "Christian M Julien",
+        "G. Abbas Nazri"
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.3390/nano16191223",
-      "pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13667162&blobtype=pdf",
-      "citation_count": 0,
-      "source_api": "Europe PMC",
-      "journal": {
-        "journal_name": "Nanomaterials (Basel)",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "perovskite solar cells"
-    },
-    {
-      "id": "PPR1389769",
-      "title": "Processing Science and Performance Evolution of All-Inorganic Perovskite Solar Cells",
-      "abstract": "",
-      "authors": [
-        "Shiva C",
-        "Karthikeyan M."
-      ],
-      "year": 2026,
-      "doi": "https://doi.org/10.21203/rs.3.rs-11770588/v1",
+      "year": 1994,
+      "doi": "https://doi.org/10.1007/978-1-4615-2704-6",
       "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Europe PMC",
+      "citation_count": 303,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "Indexed Scientific Journal",
+        "journal_name": "Kluwer international series in engineering and computer science",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
+        "quartile": "Q3",
+        "quality_tier": "Peer-Reviewed (Q3)",
         "publisher": "Academic Publisher"
-      },
-      "subfield": "perovskite solar cells"
-    },
-    {
-      "id": "10.2172/2326225",
-      "title": "Sulfide Glass Solid-State Electrolyte Separators for Semi-Solid Li-S Batteries",
-      "abstract": "",
-      "authors": [
-        "Tom Yersak"
-      ],
-      "year": 2023,
-      "doi": "https://doi.org/10.2172/2326225",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
-      "journal": {
-        "journal_name": "TechBlick - Battery Materials and Solid-State Batteries",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "US DOE"
       },
       "subfield": "solid state battery materials"
     },
     {
-      "id": "10.1021/scimeetings.0c02744",
-      "title": "Solid-state NMR for characterising next generation battery materials",
-      "abstract": "",
+      "id": "https://openalex.org/W3171577284",
+      "title": "Accelerated Atomistic Modeling of Solid-State Battery Materials With Machine Learning",
+      "abstract": "Materials for solid-state batteries often exhibit complex chemical compositions, defects, and disorder, making both experimental characterization and direct modeling with first principles methods challenging. Machine learning (ML) has proven versatile for accelerating or circumventing first-principles calculations, thereby facilitating the modeling of materials properties that are otherwise hard to access. ML potentials trained on accurate first principles data enable computationally efficient linear-scaling atomistic simulations with an accuracy close to the reference method. ML-based property-prediction and inverse design techniques are powerful for the computational search for new materials. Here, we give an overview of recent methodological advancements of ML techniques for atomic-scale modeling and materials design. We review applications to materials for solid-state batteries, including electrodes, solid electrolytes, coatings, and the complex interfaces involved.",
       "authors": [
-        "Valerie Seymour"
+        "Haoyue Guo",
+        "Qian Wang",
+        "Annika Stuke",
+        "Alexander Urban",
+        "Nongnuch Artrith"
       ],
-      "year": 2020,
-      "doi": "https://doi.org/10.1021/scimeetings.0c02744",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
+      "year": 2021,
+      "doi": "https://doi.org/10.3389/fenrg.2021.695902",
+      "pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.695902/pdf",
+      "citation_count": 78,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "Academic Journal",
+        "journal_name": "Frontiers in Energy Research",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "American Chemical Society (ACS)"
+        "publisher": "Academic Publisher"
       },
       "subfield": "solid state battery materials"
     },
     {
-      "id": "http://arxiv.org/abs/2602.12608v2",
-      "title": "Introduction to High-Temperature Superconductivity for Solid State Chemists",
-      "abstract": "Superconductivity is one of the most amazing properties that metallic conductors exhibit. Electrical resistance is completely eliminated below the critical temperature (Tc), which is the most important parameter in superconductivity. Since the discovery of copper oxide superconductors 39 years ago, many solid state chemists have made significant contributions to the field by discovering new compounds and producing high-quality samples for physical measurements. However, superconductivity research remains challenging for most solid state chemists because it requires knowledge of complicated solid state physics. This manuscript aims to provide a simple, intuitive introduction to superconductivity using only fundamental physics concepts that solid state chemists are familiar with. The author investigates a wide range of materials and classifies them according to the superconductivity mechanisms that may drive them. Specifically focusing on a series of copper oxide superconductors with the highest Tc at ambient conditions, the remarkable material dependence of Tc and the underlying, unconventional superconductivity mechanism that leads to the high Tc are thoroughly examined. Although our understanding of cuprate superconductivity is still fragmented, the author believes that once the branches and leaves are removed, the story will be fairly simple, similar to the phonon-based superconductivity mechanism revealed by the BCS theory. Furthermore, potential strategies for raising the Tc of cuprates and other superconductors are discussed. The author hopes that this article will pique interest in superconductors in young solid state chemists and encourage them to pursue the discovery of still unknown and unexplored room-temperature superconductors in the future.",
+      "id": "https://openalex.org/W4280633955",
+      "title": "Review on the lithium transport mechanism in solid‐state battery materials",
+      "abstract": "The growing demands to mitigate climate change and environmental degradation stimulate the rapid developments of rechargeable lithium (Li) battery technologies. Fast Li transports in battery materials are of essential significance to ensure superior Li dynamical stability and rate performance of batteries. Herein, the Li transport mechanisms in solid‐state battery materials (SSBMs) are comprehensively summarized. The collective diffusion mechanisms in solid electrolytes are elaborated, which are further understood from multiple perspectives including lattice dynamics, crystalline structure, and electronic structure. With the exponentially improving performance of computers, atomistic simulations have been playing an increasingly important role in revealing and understanding the Li transport in SSBMs, bridging the gap between experimental phenomena and theoretical models. Theoretical and experimental characterization methods for Li transports are discussed. The design strategies toward fast Li transports are classified. Finally, a perspective on the achievements and challenges of probing Li transports is provided. This article is categorized under: Structure and Mechanism > Computational Materials Science",
       "authors": [
-        "Zenji Hiroi"
+        "Zhongheng Fu",
+        "Xiang Chen",
+        "Qiang Zhang"
+      ],
+      "year": 2022,
+      "doi": "https://doi.org/10.1002/wcms.1621",
+      "pdf_url": "",
+      "citation_count": 63,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "solid state battery materials"
+    },
+    {
+      "id": "41189429",
+      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
+      "abstract": "",
+      "authors": [
+        "Shen H",
+        "Jia Z",
+        "Zhang Y",
+        "Chen S",
+        "Huang Z"
       ],
       "year": 2026,
-      "doi": "https://doi.org/10.48550/arXiv.2602.12608v2",
-      "pdf_url": "https://arxiv.org/pdf/2602.12608v2",
-      "citation_count": 0,
-      "source_api": "arXiv",
+      "doi": "https://doi.org/10.1002/adma.202515467",
+      "pdf_url": "",
+      "citation_count": 3,
+      "source_api": "Europe PMC",
       "journal": {
-        "journal_name": "arXiv Preprint",
-        "is_peer_reviewed": false,
+        "journal_name": "Adv Mater",
+        "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
-        "quartile": "Preprint (Unranked)",
-        "quality_tier": "Preprint",
-        "publisher": "arXiv / Open Repository"
-      },
-      "subfield": "solid state battery materials"
-    },
-    {
-      "id": "http://arxiv.org/abs/1008.3001v1",
-      "title": "Contraction and expansion effects on the substitution-defect properties of thirteen alloying elements in bcc Fe",
-      "abstract": "Proposed as blanket structural materials for fusion power reactors, reduced activation ferritic/martensitic (RAFM) steel undergoes volume expanding and contracting in a cyclic mode under service environment. Particularly, being subjected to significant fluxes of fusion neutrons RAFM steel suffers considerable local volume variations in the radiation damage involved regions. It is necessary to study the structure properties of the alloying elements in contraction and expansion states. In this paper we studied local substitution structures of thirteen alloying elements Al, Co, Cr, Cu, Mn, Mo, Nb, Ni, Si, Ta, Ti, V, and W in bcc Fe and calculated their substitutional energies in the volume variation range from -1.0% to 1.0%. From the structure relaxation results of the first five neighbor shells around the substitutional atom we find the relaxation in each neighbor shell keeps approximately uniform within the volume variation from -1.0% to 1.0% except those of Mn and the relaxation of the fifth neighbor shell is stronger than that of the third and forth, indicating that the lattice distortion due to the substitution atom is easier to spread in <111> direction than in other direction. The relaxation pattern and intensity are related to the size and electron structure of the substitutional atom. For some alloying elements, such as Mo, Nb, Ni, Ta, Ti and W, the substitutional energy decreases noticeably when the volume increases. Further analysis show that the substitutional energy comprises the energy variation originated from local structure relaxation and the chemical potential difference of the substitutional atom between its elemental crystalline state and the solid solution phase in bcc Fe. We think the approximately uniform relaxation of each neighbor shell around a substitutional atom give rise to a linear decrease in the substitutional energy with the increasing volume.",
-      "authors": [
-        "Wei Liu",
-        "Wei-Lu Wang",
-        "C. S. Liu",
-        "Q. F. Fang",
-        "Qun-Ying Huang"
-      ],
-      "year": 2010,
-      "doi": "https://doi.org/10.48550/arXiv.1008.3001v1",
-      "pdf_url": "https://arxiv.org/pdf/1008.3001v1",
-      "citation_count": 0,
-      "source_api": "arXiv",
-      "journal": {
-        "journal_name": "arXiv Preprint",
-        "is_peer_reviewed": false,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Preprint (Unranked)",
-        "quality_tier": "Preprint",
-        "publisher": "arXiv / Open Repository"
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
       },
       "subfield": "solid state battery materials"
     },
@@ -325,95 +338,131 @@
       "subfield": "graphene 2D materials"
     },
     {
-      "id": "10.1063/12.0005242",
-      "title": "Sponsors: International Congress on Graphene, 2D Materials and Applications 2D Materials 2019",
-      "abstract": "",
-      "authors": [],
-      "year": 2021,
-      "doi": "https://doi.org/10.1063/12.0005242",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
-      "journal": {
-        "journal_name": "AIP Conference Proceedings",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "AIP Publishing"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
-      "id": "10.1063/12.0004940",
-      "title": "Preface: International Congress on Graphene, 2D Materials and Applications 2D Materials 2019",
-      "abstract": "",
-      "authors": [],
-      "year": 2021,
-      "doi": "https://doi.org/10.1063/12.0004940",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
-      "journal": {
-        "journal_name": "AIP Conference Proceedings",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "AIP Publishing"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
-      "id": "http://arxiv.org/abs/2308.15820v1",
-      "title": "Fermi level depinning via insertion of a graphene buffer layer at the gold-2D tin monoxide contact",
-      "abstract": "Two-dimensional (2D) tin monoxide (SnO) has attracted much attention owing to its distinctive electronic and optical properties, which render itself suitable as a channel material in field effect transistors (FETs). However, upon contact with metals for such applications, the Fermi level pinning effect may occur, where states are induced in its band gap by the metal, hindering its intrinsic semiconducting properties. We propose the insertion of graphene at the contact interface to alleviate the metal-induced gap states. By using gold (Au) as the electrode material and monolayer SnO (mSnO) as the channel material, the geometry, bonding strength, charge transfer and tunnel barriers of charges, and electronic properties including the work function, band structure, density of states, and Schottky barriers are thoroughly investigated using first-principles calculations for the structures with and without graphene to reveal the contact behaviours and Fermi level depinning mechanism. It has been demonstrated that strong covalent bonding is formed between gold and mSnO, while the graphene interlayer forms weak van der Waals interaction with both materials, which minimises the perturbance to the band structure of mSnO. The effects of out-of-plane compression are also analysed to assess the performance of the contact under mechanical deformation, and a feasible fabrication route for the heterostructure with graphene is proposed. This work systematically explores the properties of the Au-mSnO contact for applications in FETs and provides thorough guidance for future exploitation of 2D materials in various electronic applications and for selection of buffer layers to improve metal-semiconductor contact.",
-      "authors": [
-        "Yujia Tian",
-        "Devesh R. Kripalani",
-        "Ming Xue",
-        "Kun Zhou"
-      ],
-      "year": 2023,
-      "doi": "https://doi.org/10.48550/arXiv.2308.15820v1",
-      "pdf_url": "https://arxiv.org/pdf/2308.15820v1",
-      "citation_count": 0,
-      "source_api": "arXiv",
-      "journal": {
-        "journal_name": "arXiv Preprint",
-        "is_peer_reviewed": false,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Preprint (Unranked)",
-        "quality_tier": "Preprint",
-        "publisher": "arXiv / Open Repository"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
-      "id": "10.1016/b978-0-12-800251-3.00002-x",
-      "title": "High-Entropy Alloys",
+      "id": "37955406",
+      "title": "Post-Graphene 2D Materials: Structures, Properties, and Cancer Therapy Applications",
       "abstract": "",
       "authors": [
-        "B.S. Murty",
-        "J.W. Yeh",
-        "S. Ranganathan"
+        "Kuang F",
+        "Hui T",
+        "Chen Y",
+        "Qiu M",
+        "Gao X."
       ],
-      "year": 2014,
-      "doi": "https://doi.org/10.1016/b978-0-12-800251-3.00002-x",
+      "year": 2024,
+      "doi": "https://doi.org/10.1002/adhm.202302604",
       "pdf_url": "",
-      "citation_count": 316,
-      "source_api": "Crossref",
+      "citation_count": 5,
+      "source_api": "Europe PMC",
       "journal": {
-        "journal_name": "High Entropy Alloys",
+        "journal_name": "Adv Healthc Mater",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Elsevier"
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
+      "id": "32435844",
+      "title": "Using Post-graphene 2D Materials to Detect and Remove Pesticides: Recent Advances and Future Recommendations",
+      "abstract": "",
+      "authors": [
+        "Yang Q",
+        "Lu L",
+        "Xu Q",
+        "Tang S",
+        "Yu Y."
+      ],
+      "year": 2021,
+      "doi": "https://doi.org/10.1007/s00128-020-02868-z",
+      "pdf_url": "",
+      "citation_count": 4,
+      "source_api": "Europe PMC",
+      "journal": {
+        "journal_name": "Bull Environ Contam Toxicol",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
+      "id": "https://openalex.org/W2922957936",
+      "title": "Graphene & 2D Materials: From Research to Applications",
+      "abstract": "Characterisation and understanding of 2D materials is",
+      "authors": [
+        "Richard A. P. Smith"
+      ],
+      "year": 2019,
+      "doi": "https://doi.org/10.1595/205651319x15472161674581",
+      "pdf_url": "https://technology.matthey.com/content/journals/10.1595/205651319X15472161674581?crawler=true&mimetype=application/pdf",
+      "citation_count": 3,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Johnson Matthey Technology Review",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
+      "id": "https://openalex.org/W2951539866",
+      "title": "High-entropy alloys",
+      "abstract": "",
+      "authors": [
+        "E.P. George",
+        "Dierk Raabe",
+        "Robert O. Ritchie"
+      ],
+      "year": 2019,
+      "doi": "https://doi.org/10.1038/s41578-019-0121-4",
+      "pdf_url": "",
+      "citation_count": 5572,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Nature Reviews Materials",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q2",
+        "quality_tier": "High Quality (Q2)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "high entropy alloys"
+    },
+    {
+      "id": "https://openalex.org/W2748869433",
+      "title": "Corrosion of high entropy alloys",
+      "abstract": "High entropy alloys represent a unique class of metal alloys, comprising nominally five or more elements in near equiatomic proportions. High entropy alloys have gained significant interest on the basis that the high configurational entropy of such alloy systems is purported to result in a single-phase solid solution structure. While such a single-phase structure can occur in unique systems, it is now appreciated that the definition of high entropy alloys can be broader, with systems comprising only four elements possible of forming single phases, and most five (or more) element systems actually being multi (>2) phases. To this end, the notion of compositionally complex alloys is a more general description, with the concise review herein focusing on the corrosion of compositionally complex alloys (inclusive of high entropy alloys). It is noted that generally, in spite of complex compositions and in many cases complicated microstructural heterogeneity, compositionally complex alloys are nominally corrosion-resistant. This is discussed and aspects of the status and needs are presented.",
+      "authors": [
+        "Yao Qiu",
+        "S. Thomas",
+        "Mark A. Gibson",
+        "Hamish L. Fraser",
+        "N. Birbilis"
+      ],
+      "year": 2017,
+      "doi": "https://doi.org/10.1038/s41529-017-0009-y",
+      "pdf_url": "https://www.nature.com/articles/s41529-017-0009-y.pdf",
+      "citation_count": 668,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "npj Materials Degradation",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
       },
       "subfield": "high entropy alloys"
     },
@@ -464,116 +513,102 @@
       "subfield": "high entropy alloys"
     },
     {
-      "id": "10.1016/b978-0-443-22142-2.00015-6",
-      "title": "High-entropy alloys as catalyst materials",
+      "id": "https://openalex.org/W2065608088",
+      "title": "Density functional theory methods for characterization of porous materials",
       "abstract": "",
       "authors": [
-        "Yonggang Yao",
-        "Haojie Liu"
+        "John Landers",
+        "Gennady Yu. Gor",
+        "Alexander V. Neimark"
       ],
-      "year": 2024,
-      "doi": "https://doi.org/10.1016/b978-0-443-22142-2.00015-6",
+      "year": 2013,
+      "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
+      "citation_count": 1468,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "High-Entropy Alloys",
+        "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Elsevier"
+        "quartile": "Q2",
+        "quality_tier": "High Quality (Q2)",
+        "publisher": "Academic Publisher"
       },
-      "subfield": "high entropy alloys"
+      "subfield": "density functional theory materials"
     },
     {
-      "id": "10.5772/intechopen.79558",
-      "title": "The Application of Periodic Density Functional Theory to the Study of Uranyl-Containing Materials: Thermodynamic Properties and Stability",
-      "abstract": "",
+      "id": "https://openalex.org/W2995583187",
+      "title": "Density Functional Theory for Battery Materials",
+      "abstract": "Batteries are the most widely used energy storage devices, and the lithium‐ion battery is the most heavily commercialized and most widely used battery type in the industry. However, the current rapid development of society requires a major advancement in battery materials to achieve high capacity, long life cycle, low cost, and reliable safety. Therefore, many new efficient energy storage materials and battery systems are being developed and explored, and their working mechanisms must be clearly understood before industrial application. In recent years, density functional theory (DFT) has been employed in the energy storage field and has made significant contributions to the understanding of electrochemical reaction mechanisms and to virtual screening of promising energy storage materials. In this review, the applications of DFT to battery materials are summarized and exemplified by some representative and up‐to‐date studies in the literature. The main focuses in this review include the following: 1) structural stability estimation by cohesive energy, formation energy, Gibbs free energy, and phonon dispersion spectra calculations; 2) the Gibbs free energy calculations for electrochemical reactions, corresponding open‐circuit voltage, and theoretical capacity predictions of batteries; 3) the analyses of molecule orbitals, band structures, density of states (DOS), and charge distribution of battery materials; 4) ion transport kinetics in battery materials; 5) simulations of adsorption processes. We conclude the review with the discussion of the assessments and validation of the popular functionals against several benchmarks, and a few suggestions have been given for the selection of density functionals for battery material systems.",
       "authors": [
-        "Francisco Colmenero Ruiz"
+        "Qiu He",
+        "Bin Yu",
+        "Zhaohuai Li",
+        "Yan Zhao"
       ],
       "year": 2019,
-      "doi": "https://doi.org/10.5772/intechopen.79558",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
+      "doi": "https://doi.org/10.1002/eem2.12056",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eem2.12056",
+      "citation_count": 513,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "Density Functional Theory",
+        "journal_name": "Energy & environment materials",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "IntechOpen"
+        "publisher": "Academic Publisher"
       },
       "subfield": "density functional theory materials"
     },
     {
-      "id": "10.55677/csrb/03-v03i05y2026",
-      "title": "Applications of Density Functional Theory in Modern Materials Research",
-      "abstract": "Density Functional Theory (DFT) is currently one of the most powerful and widely employed quantum mechanical methods in modern materials science, condensed matter physics, and computational chemistry. Due to its capability to accurately describe the electronic structure of materials at the atomic level with relatively moderate computational cost, DFT has become an essential theoretical framework for investigating a broadA range of advanced materials. In recent decades, DFT has played a central role in the study of nanomaterials, two-dimensional materials, semiconductors, magnetic materials, catalysts, and optoelectronic systems. The method enables researchers to predict and analyze important physical and chemicalproperties, including electronic band structures, density of states, magnetic behavior, optical responses, adsorption mechanisms, and thermodynamic stability. This review summarizes the fundamental principles of DFT, including the Hohenberg–Kohn theorems and Kohn–Sham formalism, together with commonly used exchange–correlation approximations such as LDA, GGA, hybrid functionals, and DFT+U methods. Furthermore, important applications of DFT in gas sensing, energy storage, photocatalysis, and novel material design are discussed in detail. The advantages and limitations of DFT are also highlighted, particularly regarding band-gap prediction and strongly correlated systems. Finally, future development trends of DFT are presented in the context of artificial intelligence, machine learning, high-performance computing, and large-scale materials discovery.",
+      "id": "https://openalex.org/W2061098915",
+      "title": "Density functional theory in materials science",
+      "abstract": "Materials science is a highly interdisciplinary field. It is devoted to the understanding of the relationship between (a) fundamental physical and chemical properties governing processes at the atomistic scale with (b) typically macroscopic properties required of materials in engineering applications. For many materials, this relationship is not only determined by chemical composition, but strongly governed by microstructure. The latter is a consequence of carefully selected process conditions (e.g., mechanical forming and annealing in metallurgy or epitaxial growth in semiconductor technology). A key task of computational materials science is to unravel the often hidden composition-structure-property relationships using computational techniques. The present paper does not aim to give a complete review of all aspects of materials science. Rather, we will present the key concepts underlying the computation of selected material properties and discuss the major classes of materials to which they are applied. Specifically, our focus will be on methods used to describe single or polycrystalline bulk materials of semiconductor, metal or ceramic form.",
       "authors": [
-        "Nguyen Thanh Tung"
+        "Jörg Neugebauer",
+        "Tilmann Hickel"
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.55677/csrb/03-v03i05y2026",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
-      "journal": {
-        "journal_name": "Current Science Research Bulletin",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "International Journal of Clinical Science and Medical Research"
-      },
-      "subfield": "density functional theory materials"
-    },
-    {
-      "id": "10.1201/b15281-8",
-      "title": "- Density Functional Theory",
-      "abstract": "",
-      "authors": [],
       "year": 2013,
-      "doi": "https://doi.org/10.1201/b15281-8",
-      "pdf_url": "",
-      "citation_count": 0,
-      "source_api": "Crossref",
+      "doi": "https://doi.org/10.1002/wcms.1125",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1125",
+      "citation_count": 288,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "Electronic Structure of Materials",
+        "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "CRC Press"
+        "publisher": "Academic Publisher"
       },
       "subfield": "density functional theory materials"
     },
     {
-      "id": "10.32657/10220/48616",
-      "title": "Density functional theory investigation of emerging two-dimensional heterostructured materials",
-      "abstract": "",
+      "id": "https://openalex.org/W4412015530",
+      "title": "A Review on Computational Density Functional Theory Material Modelling Application in catalytic studies",
+      "abstract": "The computational studies of materials is integral part of current research community. Density functional theory relies on electron density distribution of constituents of material of interest. The importance of Computational calculations become very essential for providing interpretation of experimental observed result and also help as important tool for verification of catalyst efficiency, mechanism of catalyst and reagent interaction with catalyst. This review in the elaborate various aspects of catalytic theoretical calculation and its application reported in literature over the years. The catalytic study calculation of material involve electron density of materials, finding of active site and reactivity of particular catalyst, adsorption studies of reactant and by-product over the materials of interest. Pore size dependency depends on how reactant more effectively involve in the catalytic mechanism. The band gap determination helps material property such as conductors, semiconductors and insulation property, it also help in the theoretical studies of optical property. The crystal structure and crystal phase are also influence in the catalysis of reaction.",
       "authors": [
-        "Andrey Kistanov"
+        "Md Sayeed T",
+        "Jithesh K",
+        "P.K. Anitha"
       ],
-      "year": null,
-      "doi": "https://doi.org/10.32657/10220/48616",
-      "pdf_url": "",
+      "year": 2024,
+      "doi": "https://doi.org/10.53555/ajbr.v27i6s.7930",
+      "pdf_url": "https://africanjournalofbiomedicalresearch.com/index.php/AJBR/article/download/7930/6622",
       "citation_count": 0,
-      "source_api": "Crossref",
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "Academic Journal",
+        "journal_name": "African Journal of Biomedical Research",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Nanyang Technological University"
+        "publisher": "Academic Publisher"
       },
       "subfield": "density functional theory materials"
     }

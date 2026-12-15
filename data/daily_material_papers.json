@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:28:36.668870Z",
+  "updated_at": "2026-12-15T17:34:20.503854Z",
   "count": 24,
   "papers": [
     {
@@ -114,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8400,
+      "citation_count": 8406,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -140,7 +140,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1016/j.solmat.2015.12.025",
       "pdf_url": "http://handle.unsw.edu.au/1959.4/unsworks_38687",
-      "citation_count": 1138,
+      "citation_count": 1139,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Solar Energy Materials and Solar Cells",
@@ -167,7 +167,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1002/advs.201500324",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.201500324",
-      "citation_count": 714,
+      "citation_count": 715,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Advanced Science",
@@ -194,7 +194,7 @@
       "year": 2025,
       "doi": "https://doi.org/10.1038/s43586-024-00373-9",
       "pdf_url": "",
-      "citation_count": 448,
+      "citation_count": 449,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Methods Primers",
@@ -284,29 +284,25 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "41189429",
-      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
+      "id": "10.2172/2326225",
+      "title": "Sulfide Glass Solid-State Electrolyte Separators for Semi-Solid Li-S Batteries",
       "abstract": "",
       "authors": [
-        "Shen H",
-        "Jia Z",
-        "Zhang Y",
-        "Chen S",
-        "Huang Z"
+        "Tom Yersak"
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1002/adma.202515467",
+      "year": 2023,
+      "doi": "https://doi.org/10.2172/2326225",
       "pdf_url": "",
-      "citation_count": 3,
-      "source_api": "Europe PMC",
+      "citation_count": 0,
+      "source_api": "Crossref",
       "journal": {
-        "journal_name": "Adv Mater",
+        "journal_name": "TechBlick - Battery Materials and Solid-State Batteries",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
+        "publisher": "US DOE"
       },
       "subfield": "solid state battery materials"
     },
@@ -338,60 +334,6 @@
       "subfield": "graphene 2D materials"
     },
     {
-      "id": "37955406",
-      "title": "Post-Graphene 2D Materials: Structures, Properties, and Cancer Therapy Applications",
-      "abstract": "",
-      "authors": [
-        "Kuang F",
-        "Hui T",
-        "Chen Y",
-        "Qiu M",
-        "Gao X."
-      ],
-      "year": 2024,
-      "doi": "https://doi.org/10.1002/adhm.202302604",
-      "pdf_url": "",
-      "citation_count": 5,
-      "source_api": "Europe PMC",
-      "journal": {
-        "journal_name": "Adv Healthc Mater",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
-      "id": "32435844",
-      "title": "Using Post-graphene 2D Materials to Detect and Remove Pesticides: Recent Advances and Future Recommendations",
-      "abstract": "",
-      "authors": [
-        "Yang Q",
-        "Lu L",
-        "Xu Q",
-        "Tang S",
-        "Yu Y."
-      ],
-      "year": 2021,
-      "doi": "https://doi.org/10.1007/s00128-020-02868-z",
-      "pdf_url": "",
-      "citation_count": 4,
-      "source_api": "Europe PMC",
-      "journal": {
-        "journal_name": "Bull Environ Contam Toxicol",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
       "id": "https://openalex.org/W2922957936",
       "title": "Graphene & 2D Materials: From Research to Applications",
       "abstract": "Characterisation and understanding of 2D materials is",
@@ -415,6 +357,60 @@
       "subfield": "graphene 2D materials"
     },
     {
+      "id": "https://openalex.org/W7204468031",
+      "title": "Graphene as a Synthetic Platform for Post‐Graphene 2D Materials and Heterostructures",
+      "abstract": "Graphene's pioneering role as the first isolated and systematically studied 2D material has fueled intense research into its synthesis and applications, while simultaneously accelerating the discovery and development of numerous other 2D materials. Recent progress in synthesizing high-quality graphene, especially through the chemical vapor deposition (CVD) method, has been particularly significant, solidifying its position as a critical platform for propelling research across the entire field of 2D materials. This review summarizes the applications of high-quality graphene single crystals and films in synthesizing and engineering other 2D materials-including conventional inorganic and emerging organic 2D materials. We focus specifically on graphene's functions as a growth substrate and epitaxial template for optimizing the preparation of post-graphene 2D materials, and on its use in constructing heterostructures that broaden application prospects and enhance device performance. We further examine current challenges and future research directions, aiming to leverage high-quality graphene to achieve facile synthesis of post-graphene 2D materials and their heterostructures with precise control over composition, orientation, and interfacial interactions. Such advances are anticipated to enable high-performance devices in next-generation electronics, optoelectronics, sensors, catalysts, spintronics, and beyond.",
+      "authors": [
+        "Jing Wen",
+        "Boxi Yin",
+        "Jun Shen",
+        "Jing Li",
+        "Shan Liu"
+      ],
+      "year": 2026,
+      "doi": "https://doi.org/10.1002/anie.9317311",
+      "pdf_url": "",
+      "citation_count": 2,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Angewandte Chemie International Edition",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
+      "id": "https://openalex.org/W4396606210",
+      "title": "Bismuth tri-iodide – Graphene 2D material",
+      "abstract": "",
+      "authors": [
+        "L. Fornaro",
+        "Camila Maidana",
+        "Heinkel Bentos Pereira",
+        "Ana Lía Noguera",
+        "Álvaro Olivera"
+      ],
+      "year": 2024,
+      "doi": "https://doi.org/10.1016/j.jcrysgro.2024.127738",
+      "pdf_url": "",
+      "citation_count": 1,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Journal of Crystal Growth",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "graphene 2D materials"
+    },
+    {
       "id": "https://openalex.org/W2951539866",
       "title": "High-entropy alloys",
       "abstract": "",
@@ -426,7 +422,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5572,
+      "citation_count": 5576,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -524,7 +520,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1468,
+      "citation_count": 1470,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",

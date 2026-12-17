@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:33:18.087861Z",
+  "updated_at": "2026-12-17T03:51:59.880536Z",
   "count": 24,
   "papers": [
     {
@@ -284,29 +284,25 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "41189429",
-      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
+      "id": "10.2172/2326225",
+      "title": "Sulfide Glass Solid-State Electrolyte Separators for Semi-Solid Li-S Batteries",
       "abstract": "",
       "authors": [
-        "Shen H",
-        "Jia Z",
-        "Zhang Y",
-        "Chen S",
-        "Huang Z"
+        "Tom Yersak"
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1002/adma.202515467",
+      "year": 2023,
+      "doi": "https://doi.org/10.2172/2326225",
       "pdf_url": "",
-      "citation_count": 3,
-      "source_api": "Europe PMC",
+      "citation_count": 0,
+      "source_api": "Crossref",
       "journal": {
-        "journal_name": "Adv Mater",
+        "journal_name": "TechBlick - Battery Materials and Solid-State Batteries",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
+        "publisher": "US DOE"
       },
       "subfield": "solid state battery materials"
     },

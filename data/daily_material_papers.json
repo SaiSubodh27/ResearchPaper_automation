@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:58:52.706238Z",
+  "updated_at": "2026-12-24T04:02:42.034139Z",
   "count": 24,
   "papers": [
     {
@@ -114,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8473,
+      "citation_count": 8482,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -140,7 +140,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1016/j.solmat.2015.12.025",
       "pdf_url": "http://handle.unsw.edu.au/1959.4/unsworks_38687",
-      "citation_count": 1148,
+      "citation_count": 1151,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Solar Energy Materials and Solar Cells",
@@ -194,7 +194,7 @@
       "year": 2025,
       "doi": "https://doi.org/10.1038/s43586-024-00373-9",
       "pdf_url": "",
-      "citation_count": 462,
+      "citation_count": 461,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Methods Primers",
@@ -426,7 +426,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5626,
+      "citation_count": 5631,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -453,7 +453,7 @@
       "year": 2017,
       "doi": "https://doi.org/10.1038/s41529-017-0009-y",
       "pdf_url": "https://www.nature.com/articles/s41529-017-0009-y.pdf",
-      "citation_count": 673,
+      "citation_count": 674,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "npj Materials Degradation",
@@ -467,48 +467,51 @@
       "subfield": "high entropy alloys"
     },
     {
-      "id": "10.1007/978-3-319-27013-5_1",
-      "title": "Overview of High-Entropy Alloys",
+      "id": "43174777",
+      "title": "High-Entropy Alloys Produced by Additive Manufacturing: A Review",
       "abstract": "",
       "authors": [
-        "Jien-Wei Yeh"
+        "Daza J",
+        "Wederni A",
+        "Montoro L",
+        "Suñol JJ."
       ],
-      "year": 2016,
-      "doi": "https://doi.org/10.1007/978-3-319-27013-5_1",
-      "pdf_url": "",
-      "citation_count": 37,
-      "source_api": "Crossref",
+      "year": 2026,
+      "doi": "https://doi.org/10.3390/ma19235155",
+      "pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13860281&blobtype=pdf",
+      "citation_count": 0,
+      "source_api": "Europe PMC",
       "journal": {
-        "journal_name": "High-Entropy Alloys",
+        "journal_name": "Materials (Basel)",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Springer International Publishing"
+        "publisher": "Academic Publisher"
       },
       "subfield": "high entropy alloys"
     },
     {
-      "id": "10.1007/978-3-319-27013-5_11",
-      "title": "Design of High-Entropy Alloys",
+      "id": "42649680",
+      "title": "Recent Advances in High-Entropy Alloys",
       "abstract": "",
       "authors": [
-        "Michael C. Gao"
+        "Xu H."
       ],
-      "year": 2016,
-      "doi": "https://doi.org/10.1007/978-3-319-27013-5_11",
-      "pdf_url": "",
-      "citation_count": 32,
-      "source_api": "Crossref",
+      "year": 2026,
+      "doi": "https://doi.org/10.3390/e28080885",
+      "pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13512207&blobtype=pdf",
+      "citation_count": 0,
+      "source_api": "Europe PMC",
       "journal": {
-        "journal_name": "High-Entropy Alloys",
+        "journal_name": "Entropy (Basel)",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
         "quartile": "Q4",
         "quality_tier": "Indexed (Q4)",
-        "publisher": "Springer International Publishing"
+        "publisher": "Academic Publisher"
       },
       "subfield": "high entropy alloys"
     },
@@ -524,7 +527,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1491,
+      "citation_count": 1493,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
@@ -550,7 +553,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1002/eem2.12056",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eem2.12056",
-      "citation_count": 519,
+      "citation_count": 520,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Energy & environment materials",
@@ -574,7 +577,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1002/wcms.1125",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1125",
-      "citation_count": 292,
+      "citation_count": 293,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",

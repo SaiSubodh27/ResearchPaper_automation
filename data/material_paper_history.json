@@ -3068,5 +3068,350 @@
       "publisher": "Academic Publisher"
     },
     "subfield": "high entropy alloys"
+  },
+  {
+    "id": "43229645",
+    "title": "From Stage-Wise Acceleration to Cross-Stage Integration in AI-Driven Materials Discovery",
+    "abstract": "",
+    "authors": [
+      "Seo DH",
+      "Kwon O",
+      "Kim D",
+      "Hong S",
+      "Li J"
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acsnano.6c18190",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "ACS Nano",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "material science discovery"
+  },
+  {
+    "id": "43165820",
+    "title": "Discovery of Semiconductor Materials for Energy Applications: From Automated to Active-Learning-Driven Autonomous Workflows",
+    "abstract": "",
+    "authors": [
+      "Barabash A",
+      "Stroyuk O",
+      "Wu J",
+      "Lüer L",
+      "Friederich P"
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.chemrev.6c00421",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Chem Rev",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "material science discovery"
+  },
+  {
+    "id": "43103245",
+    "title": "Physics-guided and AI-assisted solvent discovery and scale-up for low-temperature recovery of LFP cathode manufacturing scrap",
+    "abstract": "",
+    "authors": [
+      "Khoshkelat LH",
+      "Frisone D",
+      "Chowdhury T",
+      "Ziegler C",
+      "Belharouak I"
+    ],
+    "year": 2027,
+    "doi": "https://doi.org/10.1016/j.wasman.2026.116013",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Waste Manag",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "material science discovery"
+  },
+  {
+    "id": "43204659",
+    "title": "Crystallization-Driven Directional Segregation of Additives in Perovskite Solar Cells",
+    "abstract": "",
+    "authors": [
+      "Zhu M",
+      "Yu Y",
+      "Ince M",
+      "Yusoff ARBM",
+      "Gao P."
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acsami.6c22273",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "ACS Appl Mater Interfaces",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "perovskite solar cells"
+  },
+  {
+    "id": "43181973",
+    "title": "Impact of Deposition Sequence on Sequentially Evaporated Perovskite Solar Cells",
+    "abstract": "",
+    "authors": [
+      "Mahmoud MAA",
+      "Vivas JSO",
+      "Hatt U",
+      "Riepe S",
+      "Kore BP"
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/advs.79272",
+    "pdf_url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC13864970&blobtype=pdf",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Adv Sci (Weinh)",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "perovskite solar cells"
+  },
+  {
+    "id": "43229465",
+    "title": "Pyridine Derivatives for Perovskite Solar Cells: Molecular Design and Functionalization Strategies",
+    "abstract": "",
+    "authors": [
+      "Peng Y",
+      "Li C",
+      "Sheibani E",
+      "Xu B."
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/chem.72035",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Chemistry",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "perovskite solar cells"
+  },
+  {
+    "id": "43161463",
+    "title": "Halide-polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries",
+    "abstract": "",
+    "authors": [
+      "Yue J",
+      "Wang X",
+      "Zhang S",
+      "Fu J",
+      "Lin X"
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1038/s41565-026-02345-4",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Nat Nanotechnol",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "solid state battery materials"
+  },
+  {
+    "id": "43096159",
+    "title": "Single crystallinity suppresses structural and compositional rearrangement in mesoporous high-entropy alloys",
+    "abstract": "",
+    "authors": [
+      "Higo T",
+      "Nandan R",
+      "Kaneti YV",
+      "Asakura Y",
+      "Henzie J"
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1039/d6cc05993g",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Chem Commun (Camb)",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "high entropy alloys"
+  },
+  {
+    "id": "43185896",
+    "title": "Eutectic High-Entropy Alloys in the Past Decade: Progress, Challenges, and Future Perspectives",
+    "abstract": "",
+    "authors": [
+      "Jia Y",
+      "Wang M",
+      "Wang Z",
+      "Wu Q",
+      "Jiao W"
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.chemrev.6c00614",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Chem Rev",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "high entropy alloys"
+  },
+  {
+    "id": "43198068",
+    "title": "Semilocal Exchange-Correlation Approximations in Density Functional Theory",
+    "abstract": "",
+    "authors": [
+      "Tran F",
+      "Lehtola S",
+      "Pittalis S",
+      "Marques MAL."
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.chemrev.6c00170",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "Chem Rev",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "density functional theory materials"
+  },
+  {
+    "id": "43112437",
+    "title": "Diffusion Quantum Monte Carlo Benchmark of Density Functional Approximations for Thickness-Dependent Interlayer Bonding in Arsenene",
+    "abstract": "",
+    "authors": [
+      "Ahn J",
+      "Kang SH",
+      "Krogel JT."
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jctc.6c01392",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "J Chem Theory Comput",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "density functional theory materials"
+  },
+  {
+    "id": "43125379",
+    "title": "Double-Hybrid Multiconfigurational Pair-Density Functional Theory",
+    "abstract": "",
+    "authors": [
+      "Petrov K",
+      "Rolik Z",
+      "Kállay M."
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jctc.6c02049",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "J Chem Theory Comput",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "density functional theory materials"
+  },
+  {
+    "id": "43158887",
+    "title": "Pseudo-cubic, tetragonal, and orthorhombic MAPbI 3 perovskite phases as promising optoelectronic materials for next-generation photovoltaic applications: density functional theory calculations",
+    "abstract": "",
+    "authors": [
+      "Elmir A",
+      "Allali F",
+      "Hermas R",
+      "Ben-Abbad H",
+      "Elbiyaali A."
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s00894-026-07042-6",
+    "pdf_url": "",
+    "citation_count": 0,
+    "source_api": "Europe PMC",
+    "journal": {
+      "journal_name": "J Mol Model",
+      "is_peer_reviewed": true,
+      "citation_score": 0.0,
+      "h_index": 0,
+      "quartile": "Q4",
+      "quality_tier": "Indexed (Q4)",
+      "publisher": "Academic Publisher"
+    },
+    "subfield": "density functional theory materials"
   }
 ]

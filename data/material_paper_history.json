@@ -431,7 +431,7 @@
     "year": 2019,
     "doi": "https://doi.org/10.1038/s41578-019-0121-4",
     "pdf_url": "",
-    "citation_count": 5631,
+    "citation_count": 5642,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Reviews Materials",
@@ -759,7 +759,7 @@
     "year": 2014,
     "doi": "https://doi.org/10.1038/nphoton.2014.134",
     "pdf_url": "",
-    "citation_count": 8482,
+    "citation_count": 8497,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Photonics",
@@ -1119,7 +1119,7 @@
     "year": 2013,
     "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
     "pdf_url": "",
-    "citation_count": 1493,
+    "citation_count": 1494,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
@@ -1856,10 +1856,10 @@
     "year": 2015,
     "doi": "https://doi.org/10.1007/978-3-319-23871-5",
     "pdf_url": "",
-    "citation_count": 148,
+    "citation_count": 149,
     "source_api": "OpenAlex",
     "journal": {
-      "journal_name": "Springer series in materials science",
+      "journal_name": "Springer Series in Materials Science",
       "is_peer_reviewed": true,
       "citation_score": 0.0,
       "h_index": 0,
@@ -1883,7 +1883,7 @@
     "year": 2024,
     "doi": "https://doi.org/10.1021/acs.chemmater.4c02257",
     "pdf_url": "",
-    "citation_count": 31,
+    "citation_count": 32,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Chemistry of Materials",
@@ -1934,7 +1934,7 @@
     "year": 2016,
     "doi": "https://doi.org/10.1016/j.solmat.2015.12.025",
     "pdf_url": "http://handle.unsw.edu.au/1959.4/unsworks_38687",
-    "citation_count": 1151,
+    "citation_count": 1152,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Solar Energy Materials and Solar Cells",
@@ -1988,7 +1988,7 @@
     "year": 2021,
     "doi": "https://doi.org/10.3389/fenrg.2021.695902",
     "pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.695902/pdf",
-    "citation_count": 79,
+    "citation_count": 80,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Frontiers in Energy Research",
@@ -2142,7 +2142,7 @@
     "year": 2019,
     "doi": "https://doi.org/10.1002/eem2.12056",
     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eem2.12056",
-    "citation_count": 520,
+    "citation_count": 521,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Energy & environment materials",
@@ -2194,7 +2194,7 @@
     "year": 2025,
     "doi": "https://doi.org/10.1038/s43586-024-00373-9",
     "pdf_url": "",
-    "citation_count": 461,
+    "citation_count": 462,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Reviews Methods Primers",

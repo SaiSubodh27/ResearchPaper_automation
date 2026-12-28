@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:19:40.564113Z",
+  "updated_at": "2026-12-28T03:51:07.327883Z",
   "count": 24,
   "papers": [
     {
@@ -114,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8500,
+      "citation_count": 8503,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -194,7 +194,7 @@
       "year": 2025,
       "doi": "https://doi.org/10.1038/s43586-024-00373-9",
       "pdf_url": "",
-      "citation_count": 462,
+      "citation_count": 463,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Methods Primers",
@@ -259,6 +259,32 @@
       "subfield": "solid state battery materials"
     },
     {
+      "id": "https://openalex.org/W4312121287",
+      "title": "Importance of Thermal Transport for the Design of Solid-State Battery Materials",
+      "abstract": "Increasing demand for safe and reliable energy storage drives research in all-solid-state batteries, and better battery design motivates researchers to understand the thermal properties of battery materials.",
+      "authors": [
+        "Matthias T. Agne",
+        "Thorben Böger",
+        "Tim Bernges",
+        "Wolfgang G. Zeier"
+      ],
+      "year": 2022,
+      "doi": "https://doi.org/10.1103/prxenergy.1.031002",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PRXEnergy.1.031002",
+      "citation_count": 71,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "PRX Energy",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q4",
+        "quality_tier": "Indexed (Q4)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "solid state battery materials"
+    },
+    {
       "id": "https://openalex.org/W4280633955",
       "title": "Review on the lithium transport mechanism in solid‐state battery materials",
       "abstract": "The growing demands to mitigate climate change and environmental degradation stimulate the rapid developments of rechargeable lithium (Li) battery technologies. Fast Li transports in battery materials are of essential significance to ensure superior Li dynamical stability and rate performance of batteries. Herein, the Li transport mechanisms in solid‐state battery materials (SSBMs) are comprehensively summarized. The collective diffusion mechanisms in solid electrolytes are elaborated, which are further understood from multiple perspectives including lattice dynamics, crystalline structure, and electronic structure. With the exponentially improving performance of computers, atomistic simulations have been playing an increasingly important role in revealing and understanding the Li transport in SSBMs, bridging the gap between experimental phenomena and theoretical models. Theoretical and experimental characterization methods for Li transports are discussed. The design strategies toward fast Li transports are classified. Finally, a perspective on the achievements and challenges of probing Li transports is provided. This article is categorized under: Structure and Mechanism > Computational Materials Science",
@@ -284,31 +310,30 @@
       "subfield": "solid state battery materials"
     },
     {
-      "id": "41189429",
-      "title": "Non-Equilibrium Manufacturing for High-Energy-Input Solid-State Battery Materials",
-      "abstract": "",
+      "id": "https://openalex.org/W2056280638",
+      "title": "2D materials: to graphene and beyond",
+      "abstract": "This review is an attempt to illustrate the different alternatives in the field of 2D materials. Graphene seems to be just the tip of the iceberg and we show how the discovery of alternative 2D materials is starting to show the rest of this iceberg. The review comprises the current state-of-the-art of the vast literature in concepts and methods already known for isolation and characterization of graphene, and rationalizes the quite disperse literature in other 2D materials such as metal oxides, hydroxides and chalcogenides, and metal-organic frameworks.",
       "authors": [
-        "Shen H",
-        "Jia Z",
-        "Zhang Y",
-        "Chen S",
-        "Huang Z"
+        "Rubén Mas‐Ballesté",
+        "Cristina Gómez‐Navarro",
+        "Julio Gómez‐Herrero",
+        "Félix Zamora"
       ],
-      "year": 2026,
-      "doi": "https://doi.org/10.1002/adma.202515467",
+      "year": 2011,
+      "doi": "https://doi.org/10.1039/c0nr00323a",
       "pdf_url": "",
-      "citation_count": 3,
-      "source_api": "Europe PMC",
+      "citation_count": 1922,
+      "source_api": "OpenAlex",
       "journal": {
-        "journal_name": "Adv Mater",
+        "journal_name": "Nanoscale",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
+        "quartile": "Q2",
+        "quality_tier": "High Quality (Q2)",
         "publisher": "Academic Publisher"
       },
-      "subfield": "solid state battery materials"
+      "subfield": "graphene 2D materials"
     },
     {
       "id": "10.1007/s42114-026-01642-9",
@@ -392,29 +417,6 @@
       "subfield": "graphene 2D materials"
     },
     {
-      "id": "https://openalex.org/W2922957936",
-      "title": "Graphene & 2D Materials: From Research to Applications",
-      "abstract": "Characterisation and understanding of 2D materials is",
-      "authors": [
-        "Richard A. P. Smith"
-      ],
-      "year": 2019,
-      "doi": "https://doi.org/10.1595/205651319x15472161674581",
-      "pdf_url": "https://technology.matthey.com/content/journals/10.1595/205651319X15472161674581?crawler=true&mimetype=application/pdf",
-      "citation_count": 3,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "Johnson Matthey Technology Review",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "graphene 2D materials"
-    },
-    {
       "id": "https://openalex.org/W2951539866",
       "title": "High-entropy alloys",
       "abstract": "",
@@ -426,7 +428,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5645,
+      "citation_count": 5648,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -538,6 +540,31 @@
       "subfield": "density functional theory materials"
     },
     {
+      "id": "https://openalex.org/W2624679515",
+      "title": "Computational predictions of energy materials using density functional theory",
+      "abstract": "",
+      "authors": [
+        "Anubhav Jain",
+        "Yongwoo Shin",
+        "Kristin Aslaug Persson"
+      ],
+      "year": 2016,
+      "doi": "https://doi.org/10.1038/natrevmats.2015.4",
+      "pdf_url": "",
+      "citation_count": 1028,
+      "source_api": "OpenAlex",
+      "journal": {
+        "journal_name": "Nature Reviews Materials",
+        "is_peer_reviewed": true,
+        "citation_score": 0.0,
+        "h_index": 0,
+        "quartile": "Q2",
+        "quality_tier": "High Quality (Q2)",
+        "publisher": "Academic Publisher"
+      },
+      "subfield": "density functional theory materials"
+    },
+    {
       "id": "https://openalex.org/W2995583187",
       "title": "Density Functional Theory for Battery Materials",
       "abstract": "Batteries are the most widely used energy storage devices, and the lithium‐ion battery is the most heavily commercialized and most widely used battery type in the industry. However, the current rapid development of society requires a major advancement in battery materials to achieve high capacity, long life cycle, low cost, and reliable safety. Therefore, many new efficient energy storage materials and battery systems are being developed and explored, and their working mechanisms must be clearly understood before industrial application. In recent years, density functional theory (DFT) has been employed in the energy storage field and has made significant contributions to the understanding of electrochemical reaction mechanisms and to virtual screening of promising energy storage materials. In this review, the applications of DFT to battery materials are summarized and exemplified by some representative and up‐to‐date studies in the literature. The main focuses in this review include the following: 1) structural stability estimation by cohesive energy, formation energy, Gibbs free energy, and phonon dispersion spectra calculations; 2) the Gibbs free energy calculations for electrochemical reactions, corresponding open‐circuit voltage, and theoretical capacity predictions of batteries; 3) the analyses of molecule orbitals, band structures, density of states (DOS), and charge distribution of battery materials; 4) ion transport kinetics in battery materials; 5) simulations of adsorption processes. We conclude the review with the discussion of the assessments and validation of the popular functionals against several benchmarks, and a few suggestions have been given for the selection of density functionals for battery material systems.",
@@ -554,30 +581,6 @@
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Energy & environment materials",
-        "is_peer_reviewed": true,
-        "citation_score": 0.0,
-        "h_index": 0,
-        "quartile": "Q4",
-        "quality_tier": "Indexed (Q4)",
-        "publisher": "Academic Publisher"
-      },
-      "subfield": "density functional theory materials"
-    },
-    {
-      "id": "https://openalex.org/W2061098915",
-      "title": "Density functional theory in materials science",
-      "abstract": "Materials science is a highly interdisciplinary field. It is devoted to the understanding of the relationship between (a) fundamental physical and chemical properties governing processes at the atomistic scale with (b) typically macroscopic properties required of materials in engineering applications. For many materials, this relationship is not only determined by chemical composition, but strongly governed by microstructure. The latter is a consequence of carefully selected process conditions (e.g., mechanical forming and annealing in metallurgy or epitaxial growth in semiconductor technology). A key task of computational materials science is to unravel the often hidden composition-structure-property relationships using computational techniques. The present paper does not aim to give a complete review of all aspects of materials science. Rather, we will present the key concepts underlying the computation of selected material properties and discuss the major classes of materials to which they are applied. Specifically, our focus will be on methods used to describe single or polycrystalline bulk materials of semiconductor, metal or ceramic form.",
-      "authors": [
-        "Jörg Neugebauer",
-        "Tilmann Hickel"
-      ],
-      "year": 2013,
-      "doi": "https://doi.org/10.1002/wcms.1125",
-      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1125",
-      "citation_count": 293,
-      "source_api": "OpenAlex",
-      "journal": {
-        "journal_name": "Wiley Interdisciplinary Reviews Computational Molecular Science",
         "is_peer_reviewed": true,
         "citation_score": 0.0,
         "h_index": 0,

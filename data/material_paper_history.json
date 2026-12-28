@@ -431,7 +431,7 @@
     "year": 2019,
     "doi": "https://doi.org/10.1038/s41578-019-0121-4",
     "pdf_url": "",
-    "citation_count": 5645,
+    "citation_count": 5648,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Reviews Materials",
@@ -759,7 +759,7 @@
     "year": 2014,
     "doi": "https://doi.org/10.1038/nphoton.2014.134",
     "pdf_url": "",
-    "citation_count": 8500,
+    "citation_count": 8503,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Photonics",
@@ -885,10 +885,10 @@
       "Julio Gómez‐Herrero",
       "Félix Zamora"
     ],
-    "year": 2010,
+    "year": 2011,
     "doi": "https://doi.org/10.1039/c0nr00323a",
     "pdf_url": "",
-    "citation_count": 1698,
+    "citation_count": 1922,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nanoscale",
@@ -2039,7 +2039,7 @@
     "year": 2022,
     "doi": "https://doi.org/10.1103/prxenergy.1.031002",
     "pdf_url": "https://link.aps.org/pdf/10.1103/PRXEnergy.1.031002",
-    "citation_count": 68,
+    "citation_count": 71,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "PRX Energy",
@@ -2116,7 +2116,7 @@
     "year": 2016,
     "doi": "https://doi.org/10.1038/natrevmats.2015.4",
     "pdf_url": "",
-    "citation_count": 1005,
+    "citation_count": 1028,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Reviews Materials",
@@ -2194,7 +2194,7 @@
     "year": 2025,
     "doi": "https://doi.org/10.1038/s43586-024-00373-9",
     "pdf_url": "",
-    "citation_count": 462,
+    "citation_count": 463,
     "source_api": "OpenAlex",
     "journal": {
       "journal_name": "Nature Reviews Methods Primers",

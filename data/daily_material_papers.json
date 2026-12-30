@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:15:51.764673Z",
+  "updated_at": "2026-12-30T04:04:03.544051Z",
   "count": 24,
   "papers": [
     {
@@ -114,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8506,
+      "citation_count": 8510,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -167,7 +167,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1002/advs.201500324",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.201500324",
-      "citation_count": 718,
+      "citation_count": 719,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Advanced Science",
@@ -322,7 +322,7 @@
       "year": 2011,
       "doi": "https://doi.org/10.1039/c0nr00323a",
       "pdf_url": "",
-      "citation_count": 1924,
+      "citation_count": 1926,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nanoscale",
@@ -428,7 +428,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5652,
+      "citation_count": 5657,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -526,7 +526,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1494,
+      "citation_count": 1496,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:33:08.806366Z",
+  "updated_at": "2027-01-02T04:00:02.075139Z",
   "count": 24,
   "papers": [
     {
@@ -41,7 +41,7 @@
       "year": 2024,
       "doi": "https://doi.org/10.1021/acs.chemmater.4c02257",
       "pdf_url": "",
-      "citation_count": 32,
+      "citation_count": 33,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Chemistry of Materials",
@@ -114,7 +114,7 @@
       "year": 2014,
       "doi": "https://doi.org/10.1038/nphoton.2014.134",
       "pdf_url": "",
-      "citation_count": 8524,
+      "citation_count": 8532,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Photonics",
@@ -194,7 +194,7 @@
       "year": 2025,
       "doi": "https://doi.org/10.1038/s43586-024-00373-9",
       "pdf_url": "",
-      "citation_count": 470,
+      "citation_count": 472,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Methods Primers",
@@ -245,7 +245,7 @@
       "year": 2021,
       "doi": "https://doi.org/10.3389/fenrg.2021.695902",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.695902/pdf",
-      "citation_count": 80,
+      "citation_count": 81,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Frontiers in Energy Research",
@@ -271,7 +271,7 @@
       "year": 2022,
       "doi": "https://doi.org/10.1103/prxenergy.1.031002",
       "pdf_url": "https://link.aps.org/pdf/10.1103/PRXEnergy.1.031002",
-      "citation_count": 71,
+      "citation_count": 72,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "PRX Energy",
@@ -428,7 +428,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1038/s41578-019-0121-4",
       "pdf_url": "",
-      "citation_count": 5663,
+      "citation_count": 5671,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -526,7 +526,7 @@
       "year": 2013,
       "doi": "https://doi.org/10.1016/j.colsurfa.2013.01.007",
       "pdf_url": "",
-      "citation_count": 1498,
+      "citation_count": 1500,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
@@ -551,7 +551,7 @@
       "year": 2016,
       "doi": "https://doi.org/10.1038/natrevmats.2015.4",
       "pdf_url": "",
-      "citation_count": 1030,
+      "citation_count": 1034,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Nature Reviews Materials",
@@ -577,7 +577,7 @@
       "year": 2019,
       "doi": "https://doi.org/10.1002/eem2.12056",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eem2.12056",
-      "citation_count": 523,
+      "citation_count": 524,
       "source_api": "OpenAlex",
       "journal": {
         "journal_name": "Energy & environment materials",
